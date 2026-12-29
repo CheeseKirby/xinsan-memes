@@ -291,6 +291,34 @@
       "image_status": "generated_card"
     },
     {
+      "id": "xsg-title-4a625f7bbb",
+      "title": "你拾他作甚！你今日捡起来，他明日还要来撒野的",
+      "item_type": "meme",
+      "summary": "从吃蛋挞的折棒《吐槽新三国》第 167 期标题中挖掘出的候选梗：你拾他作甚！你今日捡起来，他明日还要来撒野的",
+      "aliases": [],
+      "tags": [
+        "新三国",
+        "折棒",
+        "标题挖掘",
+        "候选梗"
+      ],
+      "tone": [
+        "吐槽"
+      ],
+      "language": "zh",
+      "safe": true,
+      "usage": [
+        "作为新三国语境下的吐槽短句",
+        "需要人工复核后可提升为正式梗条目"
+      ],
+      "primary_bvid": "BV1Yzp8zmEWc",
+      "source_url": "https://www.bilibili.com/video/BV1Yzp8zmEWc",
+      "source_kind": "bilibili_title_candidate",
+      "curation_status": "title_mined",
+      "candidate_score": 31,
+      "image_status": "generated_card"
+    },
+    {
       "id": "xsg-title-66f2df4088",
       "title": "一夜过去，貂蝉被董卓征服了",
       "item_type": "meme",
@@ -1264,34 +1292,6 @@
       ],
       "primary_bvid": "BV1Am7szuES9",
       "source_url": "https://www.bilibili.com/video/BV1Am7szuES9",
-      "source_kind": "bilibili_title_candidate",
-      "curation_status": "title_mined",
-      "candidate_score": 26,
-      "image_status": "generated_card"
-    },
-    {
-      "id": "xsg-title-4a625f7bbb",
-      "title": "你拾他作甚！你今日捡起来，他明日还要来撒野的",
-      "item_type": "meme",
-      "summary": "从吃蛋挞的折棒《吐槽新三国》第 167 期标题中挖掘出的候选梗：你拾他作甚！你今日捡起来，他明日还要来撒野的",
-      "aliases": [],
-      "tags": [
-        "新三国",
-        "折棒",
-        "标题挖掘",
-        "候选梗"
-      ],
-      "tone": [
-        "吐槽"
-      ],
-      "language": "zh",
-      "safe": true,
-      "usage": [
-        "作为新三国语境下的吐槽短句",
-        "需要人工复核后可提升为正式梗条目"
-      ],
-      "primary_bvid": "BV1Yzp8zmEWc",
-      "source_url": "https://www.bilibili.com/video/BV1Yzp8zmEWc",
       "source_kind": "bilibili_title_candidate",
       "curation_status": "title_mined",
       "candidate_score": 26,

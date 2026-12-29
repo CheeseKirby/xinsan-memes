@@ -1,6 +1,6 @@
 {
   "schema": "https://github.com/CheeseKirby/memes/schema/bilibili-series/v1",
-  "updated_at": "2026-12-28T14:27:04Z",
+  "updated_at": "2026-12-29T13:37:51Z",
   "seed_bvid": "BV1dzRqYVEcR",
   "series": {
     "id": 4058111,
@@ -12,17 +12,17 @@
     "url": "https://www.bilibili.com/video/BV1dzRqYVEcR",
     "stat": {
       "season_id": 4058111,
-      "view": 616742496,
-      "danmaku": 4348318,
-      "reply": 1012788,
-      "fav": 1653333,
-      "coin": 5795204,
-      "share": 498467,
+      "view": 617312628,
+      "danmaku": 4350665,
+      "reply": 1012966,
+      "fav": 1654286,
+      "coin": 5796978,
+      "share": 498776,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 13862537,
+      "like": 13869123,
       "vt": 0,
-      "vv": 616742496
+      "vv": 617312628
     }
   },
   "episodes": [
@@ -39,13 +39,13 @@
       "duration": 716,
       "pubdate": "2024-10-21T02:00:00Z",
       "stat": {
-        "view": 9839518,
-        "danmaku": 24851,
-        "reply": 13895,
-        "favorite": 77238,
-        "coin": 54102,
-        "share": 112356,
-        "like": 177862
+        "view": 9847725,
+        "danmaku": 24885,
+        "reply": 13914,
+        "favorite": 77293,
+        "coin": 54155,
+        "share": 112471,
+        "like": 178004
       }
     },
     {
@@ -61,13 +61,13 @@
       "duration": 680,
       "pubdate": "2024-10-22T02:00:00Z",
       "stat": {
-        "view": 4563866,
-        "danmaku": 12487,
-        "reply": 2097,
-        "favorite": 10891,
-        "coin": 18273,
-        "share": 3882,
-        "like": 82260
+        "view": 4567268,
+        "danmaku": 12498,
+        "reply": 2099,
+        "favorite": 10894,
+        "coin": 18285,
+        "share": 3884,
+        "like": 82308
       }
     },
     {
@@ -83,13 +83,13 @@
       "duration": 703,
       "pubdate": "2024-10-26T02:00:00Z",
       "stat": {
-        "view": 4080335,
-        "danmaku": 13281,
-        "reply": 1860,
-        "favorite": 8322,
-        "coin": 12218,
-        "share": 2972,
-        "like": 64425
+        "view": 4083526,
+        "danmaku": 13291,
+        "reply": 1865,
+        "favorite": 8327,
+        "coin": 12225,
+        "share": 2973,
+        "like": 64461
       }
     },
     {
@@ -105,13 +105,13 @@
       "duration": 701,
       "pubdate": "2024-10-27T02:00:00Z",
       "stat": {
-        "view": 3739080,
-        "danmaku": 15231,
+        "view": 3742068,
+        "danmaku": 15246,
         "reply": 1968,
-        "favorite": 8327,
-        "coin": 12126,
-        "share": 4522,
-        "like": 61548
+        "favorite": 8336,
+        "coin": 12136,
+        "share": 4523,
+        "like": 61586
       }
     },
     {
@@ -127,13 +127,13 @@
       "duration": 739,
       "pubdate": "2024-10-31T02:00:00Z",
       "stat": {
-        "view": 3593060,
-        "danmaku": 16123,
+        "view": 3595955,
+        "danmaku": 16137,
         "reply": 1738,
-        "favorite": 8606,
-        "coin": 18972,
-        "share": 5669,
-        "like": 65957
+        "favorite": 8612,
+        "coin": 18981,
+        "share": 5671,
+        "like": 65991
       }
     },
     {
@@ -149,13 +149,13 @@
       "duration": 771,
       "pubdate": "2024-11-02T02:00:00Z",
       "stat": {
-        "view": 3842620,
-        "danmaku": 13469,
-        "reply": 2125,
-        "favorite": 8282,
-        "coin": 21970,
-        "share": 2899,
-        "like": 71596
+        "view": 3845729,
+        "danmaku": 13472,
+        "reply": 2131,
+        "favorite": 8281,
+        "coin": 21972,
+        "share": 2900,
+        "like": 71636
       }
     },
     {
@@ -171,13 +171,13 @@
       "duration": 741,
       "pubdate": "2024-11-03T02:00:25Z",
       "stat": {
-        "view": 3492628,
-        "danmaku": 18267,
+        "view": 3495514,
+        "danmaku": 18277,
         "reply": 1614,
-        "favorite": 6934,
-        "coin": 15109,
-        "share": 2702,
-        "like": 59819
+        "favorite": 6938,
+        "coin": 15117,
+        "share": 2703,
+        "like": 59846
       }
     },
     {
@@ -193,13 +193,13 @@
       "duration": 793,
       "pubdate": "2024-11-05T02:00:00Z",
       "stat": {
-        "view": 3616077,
-        "danmaku": 20185,
-        "reply": 2341,
-        "favorite": 8300,
-        "coin": 28852,
-        "share": 3829,
-        "like": 75226
+        "view": 3618965,
+        "danmaku": 20193,
+        "reply": 2343,
+        "favorite": 8301,
+        "coin": 28863,
+        "share": 3834,
+        "like": 75271
       }
     },
     {
@@ -215,13 +215,13 @@
       "duration": 721,
       "pubdate": "2024-11-07T02:00:00Z",
       "stat": {
-        "view": 3603084,
-        "danmaku": 11535,
-        "reply": 2414,
-        "favorite": 8034,
-        "coin": 20039,
-        "share": 2640,
-        "like": 69552
+        "view": 3605900,
+        "danmaku": 11543,
+        "reply": 2415,
+        "favorite": 8033,
+        "coin": 20047,
+        "share": 2641,
+        "like": 69587
       }
     },
     {
@@ -237,13 +237,13 @@
       "duration": 799,
       "pubdate": "2024-11-09T02:00:00Z",
       "stat": {
-        "view": 3245515,
-        "danmaku": 11963,
-        "reply": 1525,
-        "favorite": 6819,
-        "coin": 16978,
-        "share": 1837,
-        "like": 59569
+        "view": 3248249,
+        "danmaku": 11967,
+        "reply": 1527,
+        "favorite": 6821,
+        "coin": 16980,
+        "share": 1838,
+        "like": 59597
       }
     },
     {
@@ -259,13 +259,13 @@
       "duration": 738,
       "pubdate": "2024-11-10T02:00:00Z",
       "stat": {
-        "view": 3728973,
-        "danmaku": 13449,
-        "reply": 2676,
-        "favorite": 8531,
-        "coin": 16304,
-        "share": 3210,
-        "like": 64238
+        "view": 3731887,
+        "danmaku": 13452,
+        "reply": 2677,
+        "favorite": 8533,
+        "coin": 16308,
+        "share": 3211,
+        "like": 64266
       }
     },
     {
@@ -281,13 +281,13 @@
       "duration": 821,
       "pubdate": "2024-11-12T02:00:00Z",
       "stat": {
-        "view": 3357044,
-        "danmaku": 19208,
+        "view": 3359889,
+        "danmaku": 19226,
         "reply": 1696,
-        "favorite": 7109,
-        "coin": 14797,
-        "share": 2884,
-        "like": 56707
+        "favorite": 7111,
+        "coin": 14799,
+        "share": 2886,
+        "like": 56727
       }
     },
     {
@@ -303,13 +303,13 @@
       "duration": 735,
       "pubdate": "2024-11-14T02:00:00Z",
       "stat": {
-        "view": 3344766,
-        "danmaku": 11933,
+        "view": 3347359,
+        "danmaku": 11940,
         "reply": 2814,
-        "favorite": 7320,
-        "coin": 15922,
-        "share": 5277,
-        "like": 59152
+        "favorite": 7325,
+        "coin": 15928,
+        "share": 5283,
+        "like": 59173
       }
     },
     {
@@ -325,13 +325,13 @@
       "duration": 790,
       "pubdate": "2024-11-16T02:00:00Z",
       "stat": {
-        "view": 3190664,
-        "danmaku": 10336,
-        "reply": 1482,
-        "favorite": 6474,
-        "coin": 14927,
-        "share": 1434,
-        "like": 56901
+        "view": 3193240,
+        "danmaku": 10343,
+        "reply": 1483,
+        "favorite": 6476,
+        "coin": 14929,
+        "share": 1435,
+        "like": 56929
       }
     },
     {
@@ -347,13 +347,13 @@
       "duration": 753,
       "pubdate": "2024-11-18T02:00:00Z",
       "stat": {
-        "view": 3022777,
-        "danmaku": 14398,
+        "view": 3025185,
+        "danmaku": 14406,
         "reply": 1878,
         "favorite": 5844,
-        "coin": 13678,
-        "share": 1760,
-        "like": 53621
+        "coin": 13680,
+        "share": 1763,
+        "like": 53645
       }
     },
     {
@@ -369,13 +369,13 @@
       "duration": 833,
       "pubdate": "2024-11-20T02:00:00Z",
       "stat": {
-        "view": 3479730,
-        "danmaku": 20986,
-        "reply": 3366,
-        "favorite": 8762,
-        "coin": 19895,
-        "share": 4070,
-        "like": 65233
+        "view": 3482401,
+        "danmaku": 21011,
+        "reply": 3368,
+        "favorite": 8766,
+        "coin": 19898,
+        "share": 4073,
+        "like": 65262
       }
     },
     {
@@ -391,13 +391,13 @@
       "duration": 836,
       "pubdate": "2024-11-22T02:00:00Z",
       "stat": {
-        "view": 3084882,
-        "danmaku": 10801,
-        "reply": 1816,
-        "favorite": 6352,
-        "coin": 15319,
+        "view": 3087471,
+        "danmaku": 10804,
+        "reply": 1818,
+        "favorite": 6355,
+        "coin": 15324,
         "share": 1454,
-        "like": 56471
+        "like": 56497
       }
     },
     {
@@ -413,13 +413,13 @@
       "duration": 779,
       "pubdate": "2024-11-24T02:00:00Z",
       "stat": {
-        "view": 2956233,
-        "danmaku": 8827,
-        "reply": 1559,
-        "favorite": 5544,
-        "coin": 13418,
+        "view": 2958757,
+        "danmaku": 8828,
+        "reply": 1560,
+        "favorite": 5548,
+        "coin": 13421,
         "share": 1186,
-        "like": 52214
+        "like": 52243
       }
     },
     {
@@ -435,13 +435,13 @@
       "duration": 843,
       "pubdate": "2024-11-26T02:00:00Z",
       "stat": {
-        "view": 2943717,
-        "danmaku": 20709,
-        "reply": 3143,
-        "favorite": 5471,
-        "coin": 11501,
+        "view": 2946185,
+        "danmaku": 20724,
+        "reply": 3144,
+        "favorite": 5482,
+        "coin": 11505,
         "share": 1573,
-        "like": 49857
+        "like": 49883
       }
     },
     {
@@ -457,13 +457,13 @@
       "duration": 717,
       "pubdate": "2024-11-28T02:00:00Z",
       "stat": {
-        "view": 2798530,
-        "danmaku": 7007,
-        "reply": 1195,
-        "favorite": 4735,
-        "coin": 10412,
+        "view": 2801191,
+        "danmaku": 7008,
+        "reply": 1196,
+        "favorite": 4745,
+        "coin": 10418,
         "share": 853,
-        "like": 45236
+        "like": 45259
       }
     },
     {
@@ -479,13 +479,13 @@
       "duration": 800,
       "pubdate": "2024-11-30T02:00:00Z",
       "stat": {
-        "view": 2770801,
-        "danmaku": 16701,
-        "reply": 2015,
-        "favorite": 5337,
-        "coin": 10403,
-        "share": 1247,
-        "like": 46809
+        "view": 2773281,
+        "danmaku": 16714,
+        "reply": 2018,
+        "favorite": 5339,
+        "coin": 10407,
+        "share": 1248,
+        "like": 46832
       }
     },
     {
@@ -501,13 +501,13 @@
       "duration": 787,
       "pubdate": "2024-12-02T02:00:00Z",
       "stat": {
-        "view": 2707662,
-        "danmaku": 14223,
-        "reply": 2700,
-        "favorite": 8240,
-        "coin": 58780,
-        "share": 1955,
-        "like": 73508
+        "view": 2709966,
+        "danmaku": 14244,
+        "reply": 2703,
+        "favorite": 8243,
+        "coin": 58809,
+        "share": 1956,
+        "like": 73547
       }
     },
     {
@@ -523,13 +523,13 @@
       "duration": 1380,
       "pubdate": "2024-12-04T02:00:00Z",
       "stat": {
-        "view": 2748676,
-        "danmaku": 19859,
-        "reply": 2858,
-        "favorite": 7146,
-        "coin": 34873,
+        "view": 2751036,
+        "danmaku": 19884,
+        "reply": 2860,
+        "favorite": 7150,
+        "coin": 34887,
         "share": 1645,
-        "like": 70568
+        "like": 70611
       }
     },
     {
@@ -545,13 +545,13 @@
       "duration": 1460,
       "pubdate": "2024-12-06T02:00:00Z",
       "stat": {
-        "view": 2770063,
-        "danmaku": 21550,
-        "reply": 2561,
-        "favorite": 6677,
-        "coin": 27921,
+        "view": 2772258,
+        "danmaku": 21563,
+        "reply": 2558,
+        "favorite": 6679,
+        "coin": 27933,
         "share": 1555,
-        "like": 66912
+        "like": 66946
       }
     },
     {
@@ -567,13 +567,13 @@
       "duration": 859,
       "pubdate": "2024-12-08T02:00:00Z",
       "stat": {
-        "view": 2447347,
-        "danmaku": 12641,
+        "view": 2449447,
+        "danmaku": 12652,
         "reply": 2153,
-        "favorite": 4683,
-        "coin": 11590,
-        "share": 1157,
-        "like": 45947
+        "favorite": 4685,
+        "coin": 11592,
+        "share": 1160,
+        "like": 45980
       }
     },
     {
@@ -589,13 +589,13 @@
       "duration": 857,
       "pubdate": "2024-12-10T02:00:00Z",
       "stat": {
-        "view": 2399319,
-        "danmaku": 12494,
+        "view": 2401380,
+        "danmaku": 12501,
         "reply": 1696,
         "favorite": 4533,
-        "coin": 14719,
-        "share": 1026,
-        "like": 49432
+        "coin": 14722,
+        "share": 1027,
+        "like": 49455
       }
     },
     {
@@ -611,13 +611,13 @@
       "duration": 893,
       "pubdate": "2024-12-12T02:00:00Z",
       "stat": {
-        "view": 2570680,
-        "danmaku": 11150,
+        "view": 2572732,
+        "danmaku": 11154,
         "reply": 1950,
-        "favorite": 4843,
-        "coin": 13105,
-        "share": 931,
-        "like": 49675
+        "favorite": 4845,
+        "coin": 13112,
+        "share": 932,
+        "like": 49703
       }
     },
     {
@@ -633,13 +633,13 @@
       "duration": 1001,
       "pubdate": "2024-12-14T02:00:28Z",
       "stat": {
-        "view": 2547099,
-        "danmaku": 17432,
+        "view": 2549202,
+        "danmaku": 17441,
         "reply": 2440,
         "favorite": 5208,
-        "coin": 12518,
+        "coin": 12523,
         "share": 1099,
-        "like": 48885
+        "like": 48916
       }
     },
     {
@@ -655,13 +655,13 @@
       "duration": 1300,
       "pubdate": "2024-12-16T02:00:05Z",
       "stat": {
-        "view": 3569753,
-        "danmaku": 23534,
+        "view": 3572456,
+        "danmaku": 23555,
         "reply": 3514,
-        "favorite": 10313,
-        "coin": 24065,
-        "share": 4791,
-        "like": 71284
+        "favorite": 10319,
+        "coin": 24073,
+        "share": 4794,
+        "like": 71318
       }
     },
     {
@@ -677,13 +677,13 @@
       "duration": 977,
       "pubdate": "2024-12-18T02:00:00Z",
       "stat": {
-        "view": 2753316,
-        "danmaku": 10950,
-        "reply": 2482,
-        "favorite": 5681,
-        "coin": 19271,
+        "view": 2755616,
+        "danmaku": 10957,
+        "reply": 2483,
+        "favorite": 5689,
+        "coin": 19279,
         "share": 1215,
-        "like": 57743
+        "like": 57777
       }
     },
     {
@@ -699,13 +699,13 @@
       "duration": 1005,
       "pubdate": "2024-12-20T02:00:00Z",
       "stat": {
-        "view": 2777054,
-        "danmaku": 10909,
+        "view": 2779371,
+        "danmaku": 10915,
         "reply": 2816,
-        "favorite": 6141,
-        "coin": 18372,
+        "favorite": 6143,
+        "coin": 18374,
         "share": 1156,
-        "like": 55314
+        "like": 55333
       }
     },
     {
@@ -721,13 +721,13 @@
       "duration": 1243,
       "pubdate": "2024-12-22T02:00:00Z",
       "stat": {
-        "view": 2836358,
-        "danmaku": 17457,
-        "reply": 2231,
-        "favorite": 6644,
-        "coin": 23803,
+        "view": 2838736,
+        "danmaku": 17460,
+        "reply": 2232,
+        "favorite": 6650,
+        "coin": 23805,
         "share": 1455,
-        "like": 62094
+        "like": 62122
       }
     },
     {
@@ -743,13 +743,13 @@
       "duration": 1176,
       "pubdate": "2024-12-24T02:00:00Z",
       "stat": {
-        "view": 2947243,
-        "danmaku": 17075,
-        "reply": 2786,
-        "favorite": 7586,
-        "coin": 24430,
-        "share": 2075,
-        "like": 64437
+        "view": 2949810,
+        "danmaku": 17087,
+        "reply": 2787,
+        "favorite": 7590,
+        "coin": 24434,
+        "share": 2078,
+        "like": 64465
       }
     },
     {
@@ -765,13 +765,13 @@
       "duration": 1120,
       "pubdate": "2024-12-26T02:00:00Z",
       "stat": {
-        "view": 2667010,
-        "danmaku": 13687,
+        "view": 2669452,
+        "danmaku": 13695,
         "reply": 1709,
-        "favorite": 5204,
-        "coin": 12946,
+        "favorite": 5207,
+        "coin": 12953,
         "share": 1041,
-        "like": 48636
+        "like": 48668
       }
     },
     {
@@ -787,13 +787,13 @@
       "duration": 1186,
       "pubdate": "2024-12-28T02:00:00Z",
       "stat": {
-        "view": 2549036,
-        "danmaku": 16140,
+        "view": 2551242,
+        "danmaku": 16152,
         "reply": 1760,
-        "favorite": 5267,
+        "favorite": 5272,
         "coin": 11773,
         "share": 986,
-        "like": 46031
+        "like": 46059
       }
     },
     {
@@ -809,13 +809,13 @@
       "duration": 969,
       "pubdate": "2024-12-30T02:00:00Z",
       "stat": {
-        "view": 2533329,
+        "view": 2535489,
         "danmaku": 9509,
         "reply": 2070,
-        "favorite": 5437,
-        "coin": 20592,
+        "favorite": 5444,
+        "coin": 20596,
         "share": 812,
-        "like": 56249
+        "like": 56277
       }
     },
     {
@@ -831,13 +831,13 @@
       "duration": 1319,
       "pubdate": "2025-01-01T02:00:00Z",
       "stat": {
-        "view": 2574198,
-        "danmaku": 17963,
-        "reply": 2845,
-        "favorite": 5685,
-        "coin": 17640,
+        "view": 2576531,
+        "danmaku": 17985,
+        "reply": 2846,
+        "favorite": 5695,
+        "coin": 17645,
         "share": 1026,
-        "like": 56078
+        "like": 56115
       }
     },
     {
@@ -853,13 +853,13 @@
       "duration": 1214,
       "pubdate": "2025-01-03T02:00:00Z",
       "stat": {
-        "view": 2510302,
-        "danmaku": 12242,
+        "view": 2512448,
+        "danmaku": 12251,
         "reply": 2284,
-        "favorite": 6009,
-        "coin": 25401,
+        "favorite": 6018,
+        "coin": 25413,
         "share": 921,
-        "like": 57941
+        "like": 57980
       }
     },
     {
@@ -875,13 +875,13 @@
       "duration": 1282,
       "pubdate": "2025-01-05T02:00:00Z",
       "stat": {
-        "view": 2581538,
-        "danmaku": 14426,
-        "reply": 2289,
+        "view": 2584082,
+        "danmaku": 14435,
+        "reply": 2290,
         "favorite": 5910,
-        "coin": 17130,
-        "share": 890,
-        "like": 53209
+        "coin": 17133,
+        "share": 893,
+        "like": 53247
       }
     },
     {
@@ -897,13 +897,13 @@
       "duration": 1301,
       "pubdate": "2025-01-07T02:00:00Z",
       "stat": {
-        "view": 2621717,
-        "danmaku": 14991,
-        "reply": 2450,
-        "favorite": 6025,
-        "coin": 14891,
+        "view": 2624156,
+        "danmaku": 14997,
+        "reply": 2451,
+        "favorite": 6030,
+        "coin": 14895,
         "share": 931,
-        "like": 50112
+        "like": 50139
       }
     },
     {
@@ -919,13 +919,13 @@
       "duration": 1205,
       "pubdate": "2025-01-09T02:00:00Z",
       "stat": {
-        "view": 2495887,
-        "danmaku": 13554,
-        "reply": 2503,
-        "favorite": 5603,
-        "coin": 18875,
+        "view": 2498085,
+        "danmaku": 13558,
+        "reply": 2505,
+        "favorite": 5607,
+        "coin": 18886,
         "share": 1189,
-        "like": 53441
+        "like": 53478
       }
     },
     {
@@ -941,13 +941,13 @@
       "duration": 1204,
       "pubdate": "2025-01-11T02:00:00Z",
       "stat": {
-        "view": 2564131,
-        "danmaku": 15137,
-        "reply": 2634,
-        "favorite": 5516,
-        "coin": 14325,
-        "share": 1135,
-        "like": 49501
+        "view": 2566316,
+        "danmaku": 15151,
+        "reply": 2636,
+        "favorite": 5523,
+        "coin": 14328,
+        "share": 1136,
+        "like": 49526
       }
     },
     {
@@ -963,13 +963,13 @@
       "duration": 1122,
       "pubdate": "2025-01-13T02:00:00Z",
       "stat": {
-        "view": 2255402,
-        "danmaku": 11823,
+        "view": 2257443,
+        "danmaku": 11830,
         "reply": 1836,
-        "favorite": 5044,
-        "coin": 20335,
-        "share": 689,
-        "like": 52209
+        "favorite": 5048,
+        "coin": 20337,
+        "share": 690,
+        "like": 52232
       }
     },
     {
@@ -985,13 +985,13 @@
       "duration": 1201,
       "pubdate": "2025-01-15T02:00:00Z",
       "stat": {
-        "view": 2333899,
-        "danmaku": 14180,
+        "view": 2335867,
+        "danmaku": 14183,
         "reply": 2019,
-        "favorite": 5057,
-        "coin": 15800,
-        "share": 867,
-        "like": 49754
+        "favorite": 5060,
+        "coin": 15804,
+        "share": 870,
+        "like": 49780
       }
     },
     {
@@ -1007,13 +1007,13 @@
       "duration": 904,
       "pubdate": "2025-01-17T02:00:23Z",
       "stat": {
-        "view": 2305919,
-        "danmaku": 14317,
+        "view": 2308184,
+        "danmaku": 14320,
         "reply": 1875,
-        "favorite": 5241,
-        "coin": 20647,
+        "favorite": 5240,
+        "coin": 20662,
         "share": 772,
-        "like": 54067
+        "like": 54097
       }
     },
     {
@@ -1029,13 +1029,13 @@
       "duration": 1142,
       "pubdate": "2025-01-19T02:00:00Z",
       "stat": {
-        "view": 2502211,
-        "danmaku": 15218,
-        "reply": 2516,
-        "favorite": 8877,
-        "coin": 60933,
-        "share": 1104,
-        "like": 84360
+        "view": 2504566,
+        "danmaku": 15223,
+        "reply": 2518,
+        "favorite": 8880,
+        "coin": 60969,
+        "share": 1106,
+        "like": 84407
       }
     },
     {
@@ -1051,13 +1051,13 @@
       "duration": 1209,
       "pubdate": "2025-01-21T02:00:00Z",
       "stat": {
-        "view": 2365099,
-        "danmaku": 12579,
+        "view": 2367322,
+        "danmaku": 12588,
         "reply": 1716,
-        "favorite": 5676,
-        "coin": 19300,
+        "favorite": 5671,
+        "coin": 19310,
         "share": 856,
-        "like": 52194
+        "like": 52224
       }
     },
     {
@@ -1073,13 +1073,13 @@
       "duration": 1213,
       "pubdate": "2025-01-23T02:00:00Z",
       "stat": {
-        "view": 2554943,
-        "danmaku": 12768,
-        "reply": 2535,
-        "favorite": 6760,
-        "coin": 31644,
-        "share": 1363,
-        "like": 64400
+        "view": 2557281,
+        "danmaku": 12771,
+        "reply": 2533,
+        "favorite": 6765,
+        "coin": 31660,
+        "share": 1365,
+        "like": 64441
       }
     },
     {
@@ -1095,13 +1095,13 @@
       "duration": 1222,
       "pubdate": "2025-01-25T02:00:00Z",
       "stat": {
-        "view": 2564492,
-        "danmaku": 14456,
+        "view": 2566891,
+        "danmaku": 14463,
         "reply": 2431,
-        "favorite": 6243,
-        "coin": 26072,
-        "share": 1087,
-        "like": 59815
+        "favorite": 6246,
+        "coin": 26084,
+        "share": 1088,
+        "like": 59852
       }
     },
     {
@@ -1117,13 +1117,13 @@
       "duration": 1227,
       "pubdate": "2025-01-27T02:00:00Z",
       "stat": {
-        "view": 2364310,
-        "danmaku": 14545,
+        "view": 2366459,
+        "danmaku": 14550,
         "reply": 1894,
-        "favorite": 5264,
-        "coin": 16889,
-        "share": 1010,
-        "like": 49099
+        "favorite": 5271,
+        "coin": 16901,
+        "share": 1011,
+        "like": 49133
       }
     },
     {
@@ -1139,13 +1139,13 @@
       "duration": 1434,
       "pubdate": "2025-01-29T02:00:00Z",
       "stat": {
-        "view": 2699949,
-        "danmaku": 15252,
-        "reply": 2037,
-        "favorite": 6211,
-        "coin": 18845,
-        "share": 1096,
-        "like": 52877
+        "view": 2702332,
+        "danmaku": 15263,
+        "reply": 2038,
+        "favorite": 6214,
+        "coin": 18857,
+        "share": 1097,
+        "like": 52898
       }
     },
     {
@@ -1161,13 +1161,13 @@
       "duration": 1226,
       "pubdate": "2025-01-31T02:00:00Z",
       "stat": {
-        "view": 2178646,
-        "danmaku": 13233,
-        "reply": 1746,
+        "view": 2180728,
+        "danmaku": 13242,
+        "reply": 1749,
         "favorite": 4796,
-        "coin": 14844,
+        "coin": 14850,
         "share": 915,
-        "like": 44329
+        "like": 44350
       }
     },
     {
@@ -1183,13 +1183,13 @@
       "duration": 1218,
       "pubdate": "2025-02-02T02:00:00Z",
       "stat": {
-        "view": 2297718,
-        "danmaku": 18390,
+        "view": 2299757,
+        "danmaku": 18400,
         "reply": 1799,
-        "favorite": 5163,
-        "coin": 14804,
+        "favorite": 5170,
+        "coin": 14808,
         "share": 879,
-        "like": 46020
+        "like": 46034
       }
     },
     {
@@ -1205,13 +1205,13 @@
       "duration": 1124,
       "pubdate": "2025-02-04T02:00:00Z",
       "stat": {
-        "view": 2196230,
-        "danmaku": 10463,
+        "view": 2198150,
+        "danmaku": 10470,
         "reply": 1563,
-        "favorite": 4799,
-        "coin": 23883,
-        "share": 672,
-        "like": 53759
+        "favorite": 4800,
+        "coin": 23892,
+        "share": 673,
+        "like": 53776
       }
     },
     {
@@ -1227,13 +1227,13 @@
       "duration": 1203,
       "pubdate": "2025-02-06T02:00:00Z",
       "stat": {
-        "view": 2212813,
-        "danmaku": 17721,
+        "view": 2214690,
+        "danmaku": 17734,
         "reply": 2138,
-        "favorite": 5191,
-        "coin": 19425,
-        "share": 907,
-        "like": 50082
+        "favorite": 5196,
+        "coin": 19431,
+        "share": 908,
+        "like": 50099
       }
     },
     {
@@ -1249,13 +1249,13 @@
       "duration": 1243,
       "pubdate": "2025-02-08T02:00:44Z",
       "stat": {
-        "view": 2234368,
-        "danmaku": 18059,
-        "reply": 2523,
-        "favorite": 4856,
-        "coin": 15640,
-        "share": 1048,
-        "like": 46696
+        "view": 2236223,
+        "danmaku": 18063,
+        "reply": 2524,
+        "favorite": 4870,
+        "coin": 15646,
+        "share": 1050,
+        "like": 46713
       }
     },
     {
@@ -1271,13 +1271,13 @@
       "duration": 1212,
       "pubdate": "2025-02-10T02:00:00Z",
       "stat": {
-        "view": 2286017,
-        "danmaku": 19106,
+        "view": 2288009,
+        "danmaku": 19117,
         "reply": 2531,
-        "favorite": 5883,
-        "coin": 16901,
-        "share": 1413,
-        "like": 48045
+        "favorite": 5888,
+        "coin": 16907,
+        "share": 1414,
+        "like": 48065
       }
     },
     {
@@ -1293,13 +1293,13 @@
       "duration": 1239,
       "pubdate": "2025-02-12T02:00:00Z",
       "stat": {
-        "view": 2248652,
-        "danmaku": 24519,
-        "reply": 2750,
-        "favorite": 6422,
-        "coin": 25367,
+        "view": 2250604,
+        "danmaku": 24533,
+        "reply": 2752,
+        "favorite": 6426,
+        "coin": 25369,
         "share": 1802,
-        "like": 56540
+        "like": 56562
       }
     },
     {
@@ -1315,13 +1315,13 @@
       "duration": 1209,
       "pubdate": "2025-02-14T02:00:00Z",
       "stat": {
-        "view": 2307575,
-        "danmaku": 10329,
+        "view": 2309529,
+        "danmaku": 10332,
         "reply": 1841,
-        "favorite": 4813,
-        "coin": 16449,
+        "favorite": 4819,
+        "coin": 16455,
         "share": 697,
-        "like": 47812
+        "like": 47828
       }
     },
     {
@@ -1337,13 +1337,13 @@
       "duration": 1216,
       "pubdate": "2025-02-16T02:00:00Z",
       "stat": {
-        "view": 2294166,
-        "danmaku": 14201,
+        "view": 2296121,
+        "danmaku": 14209,
         "reply": 2157,
-        "favorite": 4930,
+        "favorite": 4937,
         "coin": 14897,
         "share": 762,
-        "like": 45354
+        "like": 45371
       }
     },
     {
@@ -1359,13 +1359,13 @@
       "duration": 1217,
       "pubdate": "2025-02-18T02:00:00Z",
       "stat": {
-        "view": 2288107,
-        "danmaku": 16736,
-        "reply": 2679,
-        "favorite": 5529,
-        "coin": 16311,
-        "share": 1118,
-        "like": 46267
+        "view": 2290076,
+        "danmaku": 16744,
+        "reply": 2680,
+        "favorite": 5530,
+        "coin": 16318,
+        "share": 1119,
+        "like": 46286
       }
     },
     {
@@ -1381,13 +1381,13 @@
       "duration": 1275,
       "pubdate": "2025-02-20T02:00:00Z",
       "stat": {
-        "view": 2377010,
-        "danmaku": 13777,
-        "reply": 2248,
-        "favorite": 6448,
-        "coin": 43921,
+        "view": 2378983,
+        "danmaku": 13787,
+        "reply": 2249,
+        "favorite": 6455,
+        "coin": 43927,
         "share": 1050,
-        "like": 68544
+        "like": 68571
       }
     },
     {
@@ -1403,13 +1403,13 @@
       "duration": 1322,
       "pubdate": "2025-02-22T02:00:00Z",
       "stat": {
-        "view": 2877833,
-        "danmaku": 20015,
-        "reply": 3625,
-        "favorite": 9199,
-        "coin": 40728,
-        "share": 2778,
-        "like": 73183
+        "view": 2880424,
+        "danmaku": 20027,
+        "reply": 3629,
+        "favorite": 9205,
+        "coin": 40741,
+        "share": 2781,
+        "like": 73213
       }
     },
     {
@@ -1425,13 +1425,13 @@
       "duration": 1238,
       "pubdate": "2025-02-24T02:00:00Z",
       "stat": {
-        "view": 2376672,
+        "view": 2378728,
         "danmaku": 12168,
         "reply": 1692,
-        "favorite": 4948,
-        "coin": 18085,
+        "favorite": 4953,
+        "coin": 18091,
         "share": 723,
-        "like": 48003
+        "like": 48024
       }
     },
     {
@@ -1447,13 +1447,13 @@
       "duration": 1301,
       "pubdate": "2025-02-26T02:00:17Z",
       "stat": {
-        "view": 2633074,
-        "danmaku": 16351,
+        "view": 2635586,
+        "danmaku": 16363,
         "reply": 2696,
-        "favorite": 7291,
-        "coin": 22108,
+        "favorite": 7294,
+        "coin": 22114,
         "share": 1423,
-        "like": 54608
+        "like": 54633
       }
     },
     {
@@ -1469,13 +1469,13 @@
       "duration": 1216,
       "pubdate": "2025-02-28T02:00:00Z",
       "stat": {
-        "view": 2548859,
-        "danmaku": 12451,
-        "reply": 2556,
-        "favorite": 5437,
-        "coin": 15892,
+        "view": 2551223,
+        "danmaku": 12455,
+        "reply": 2557,
+        "favorite": 5443,
+        "coin": 15899,
         "share": 976,
-        "like": 47907
+        "like": 47929
       }
     },
     {
@@ -1491,13 +1491,13 @@
       "duration": 1264,
       "pubdate": "2025-03-02T02:00:00Z",
       "stat": {
-        "view": 2407559,
-        "danmaku": 11344,
+        "view": 2409865,
+        "danmaku": 11359,
         "reply": 1877,
-        "favorite": 5685,
-        "coin": 16075,
+        "favorite": 5692,
+        "coin": 16081,
         "share": 1055,
-        "like": 45094
+        "like": 45114
       }
     },
     {
@@ -1513,13 +1513,13 @@
       "duration": 1244,
       "pubdate": "2025-03-04T02:00:00Z",
       "stat": {
-        "view": 2271779,
-        "danmaku": 11315,
+        "view": 2273808,
+        "danmaku": 11326,
         "reply": 2152,
-        "favorite": 5526,
-        "coin": 38777,
+        "favorite": 5532,
+        "coin": 38788,
         "share": 667,
-        "like": 61999
+        "like": 62027
       }
     },
     {
@@ -1535,13 +1535,13 @@
       "duration": 1299,
       "pubdate": "2025-03-06T02:00:00Z",
       "stat": {
-        "view": 2121550,
-        "danmaku": 12691,
-        "reply": 2138,
-        "favorite": 5069,
-        "coin": 22905,
-        "share": 664,
-        "like": 48926
+        "view": 2123496,
+        "danmaku": 12710,
+        "reply": 2139,
+        "favorite": 5072,
+        "coin": 22910,
+        "share": 665,
+        "like": 48953
       }
     },
     {
@@ -1557,13 +1557,13 @@
       "duration": 1263,
       "pubdate": "2025-03-08T02:00:00Z",
       "stat": {
-        "view": 2165995,
-        "danmaku": 12184,
+        "view": 2167976,
+        "danmaku": 12189,
         "reply": 1591,
-        "favorite": 4797,
-        "coin": 18460,
+        "favorite": 4799,
+        "coin": 18466,
         "share": 682,
-        "like": 45471
+        "like": 45489
       }
     },
     {
@@ -1579,13 +1579,13 @@
       "duration": 1245,
       "pubdate": "2025-03-10T02:00:00Z",
       "stat": {
-        "view": 2426231,
-        "danmaku": 14526,
+        "view": 2428304,
+        "danmaku": 14542,
         "reply": 2307,
-        "favorite": 5194,
-        "coin": 17843,
+        "favorite": 5196,
+        "coin": 17847,
         "share": 837,
-        "like": 46623
+        "like": 46636
       }
     },
     {
@@ -1601,13 +1601,13 @@
       "duration": 1253,
       "pubdate": "2025-03-12T02:00:00Z",
       "stat": {
-        "view": 2228553,
-        "danmaku": 11917,
+        "view": 2230591,
+        "danmaku": 11921,
         "reply": 1832,
-        "favorite": 4688,
-        "coin": 16895,
-        "share": 649,
-        "like": 44261
+        "favorite": 4686,
+        "coin": 16898,
+        "share": 650,
+        "like": 44273
       }
     },
     {
@@ -1623,13 +1623,13 @@
       "duration": 1236,
       "pubdate": "2025-03-14T02:00:00Z",
       "stat": {
-        "view": 2195355,
-        "danmaku": 17431,
-        "reply": 1975,
-        "favorite": 4811,
-        "coin": 16249,
-        "share": 745,
-        "like": 43574
+        "view": 2197288,
+        "danmaku": 17436,
+        "reply": 1980,
+        "favorite": 4817,
+        "coin": 16255,
+        "share": 747,
+        "like": 43595
       }
     },
     {
@@ -1645,13 +1645,13 @@
       "duration": 1406,
       "pubdate": "2025-03-16T02:00:00Z",
       "stat": {
-        "view": 2377319,
-        "danmaku": 17773,
+        "view": 2379374,
+        "danmaku": 17784,
         "reply": 2405,
-        "favorite": 9428,
-        "coin": 85777,
+        "favorite": 9432,
+        "coin": 85817,
         "share": 1302,
-        "like": 88226
+        "like": 88267
       }
     },
     {
@@ -1667,13 +1667,13 @@
       "duration": 1347,
       "pubdate": "2025-03-18T02:00:00Z",
       "stat": {
-        "view": 2321684,
-        "danmaku": 12039,
+        "view": 2323736,
+        "danmaku": 12043,
         "reply": 1999,
-        "favorite": 5535,
-        "coin": 30469,
+        "favorite": 5541,
+        "coin": 30487,
         "share": 714,
-        "like": 53690
+        "like": 53722
       }
     },
     {
@@ -1689,13 +1689,13 @@
       "duration": 1257,
       "pubdate": "2025-03-20T02:00:00Z",
       "stat": {
-        "view": 2148737,
-        "danmaku": 11105,
+        "view": 2150664,
+        "danmaku": 11108,
         "reply": 1845,
-        "favorite": 4916,
-        "coin": 29944,
+        "favorite": 4918,
+        "coin": 29959,
         "share": 634,
-        "like": 51347
+        "like": 51381
       }
     },
     {
@@ -1711,13 +1711,13 @@
       "duration": 1307,
       "pubdate": "2025-03-22T02:00:00Z",
       "stat": {
-        "view": 2182084,
-        "danmaku": 11181,
+        "view": 2183967,
+        "danmaku": 11183,
         "reply": 1628,
-        "favorite": 4999,
-        "coin": 28099,
+        "favorite": 5004,
+        "coin": 28110,
         "share": 615,
-        "like": 51166
+        "like": 51190
       }
     },
     {
@@ -1733,13 +1733,13 @@
       "duration": 1299,
       "pubdate": "2025-03-24T02:00:00Z",
       "stat": {
-        "view": 2244960,
-        "danmaku": 16406,
+        "view": 2246854,
+        "danmaku": 16420,
         "reply": 2831,
-        "favorite": 5630,
-        "coin": 30525,
+        "favorite": 5632,
+        "coin": 30527,
         "share": 1224,
-        "like": 54385
+        "like": 54402
       }
     },
     {
@@ -1755,13 +1755,13 @@
       "duration": 1261,
       "pubdate": "2025-03-26T02:00:00Z",
       "stat": {
-        "view": 2025163,
-        "danmaku": 11429,
-        "reply": 2465,
-        "favorite": 4696,
-        "coin": 27936,
-        "share": 557,
-        "like": 50136
+        "view": 2026959,
+        "danmaku": 11436,
+        "reply": 2466,
+        "favorite": 4702,
+        "coin": 27944,
+        "share": 560,
+        "like": 50152
       }
     },
     {
@@ -1777,13 +1777,13 @@
       "duration": 1298,
       "pubdate": "2025-03-28T02:00:00Z",
       "stat": {
-        "view": 2414535,
-        "danmaku": 18414,
+        "view": 2416561,
+        "danmaku": 18420,
         "reply": 2802,
-        "favorite": 5919,
-        "coin": 21453,
+        "favorite": 5916,
+        "coin": 21457,
         "share": 1222,
-        "like": 49555
+        "like": 49574
       }
     },
     {
@@ -1799,13 +1799,13 @@
       "duration": 1364,
       "pubdate": "2025-03-30T02:00:00Z",
       "stat": {
-        "view": 2216646,
-        "danmaku": 11458,
+        "view": 2218596,
+        "danmaku": 11469,
         "reply": 2020,
-        "favorite": 5287,
-        "coin": 25366,
-        "share": 644,
-        "like": 49496
+        "favorite": 5289,
+        "coin": 25380,
+        "share": 647,
+        "like": 49519
       }
     },
     {
@@ -1821,13 +1821,13 @@
       "duration": 1357,
       "pubdate": "2025-04-01T02:00:00Z",
       "stat": {
-        "view": 2576984,
-        "danmaku": 18517,
-        "reply": 2512,
-        "favorite": 7034,
-        "coin": 26465,
+        "view": 2579376,
+        "danmaku": 18531,
+        "reply": 2513,
+        "favorite": 7043,
+        "coin": 26476,
         "share": 1431,
-        "like": 54593
+        "like": 54617
       }
     },
     {
@@ -1843,13 +1843,13 @@
       "duration": 1320,
       "pubdate": "2025-04-03T02:00:00Z",
       "stat": {
-        "view": 2304797,
-        "danmaku": 18578,
+        "view": 2306896,
+        "danmaku": 18596,
         "reply": 3311,
-        "favorite": 5616,
-        "coin": 24958,
+        "favorite": 5611,
+        "coin": 24964,
         "share": 1141,
-        "like": 50121
+        "like": 50137
       }
     },
     {
@@ -1865,13 +1865,13 @@
       "duration": 1373,
       "pubdate": "2025-04-05T02:00:00Z",
       "stat": {
-        "view": 3028558,
-        "danmaku": 26865,
-        "reply": 5211,
-        "favorite": 11254,
-        "coin": 36159,
-        "share": 7431,
-        "like": 66102
+        "view": 3031895,
+        "danmaku": 26890,
+        "reply": 5213,
+        "favorite": 11258,
+        "coin": 36173,
+        "share": 7438,
+        "like": 66128
       }
     },
     {
@@ -1887,13 +1887,13 @@
       "duration": 1378,
       "pubdate": "2025-04-07T02:00:00Z",
       "stat": {
-        "view": 2436167,
-        "danmaku": 20447,
-        "reply": 4203,
+        "view": 2438674,
+        "danmaku": 20454,
+        "reply": 4205,
         "favorite": 6050,
-        "coin": 21680,
-        "share": 2033,
-        "like": 49640
+        "coin": 21684,
+        "share": 2034,
+        "like": 49666
       }
     },
     {
@@ -1909,13 +1909,13 @@
       "duration": 1380,
       "pubdate": "2025-04-09T02:00:00Z",
       "stat": {
-        "view": 2146461,
-        "danmaku": 14057,
+        "view": 2148592,
+        "danmaku": 14070,
         "reply": 2440,
-        "favorite": 4985,
+        "favorite": 4986,
         "coin": 22183,
         "share": 757,
-        "like": 46613
+        "like": 46629
       }
     },
     {
@@ -1931,13 +1931,13 @@
       "duration": 1370,
       "pubdate": "2025-04-11T02:00:00Z",
       "stat": {
-        "view": 2021967,
-        "danmaku": 12869,
-        "reply": 2571,
-        "favorite": 4920,
-        "coin": 21886,
+        "view": 2024037,
+        "danmaku": 12879,
+        "reply": 2572,
+        "favorite": 4921,
+        "coin": 21900,
         "share": 796,
-        "like": 45094
+        "like": 45124
       }
     },
     {
@@ -1953,13 +1953,13 @@
       "duration": 1325,
       "pubdate": "2025-04-13T02:00:00Z",
       "stat": {
-        "view": 1944820,
-        "danmaku": 13253,
+        "view": 1946826,
+        "danmaku": 13270,
         "reply": 2022,
-        "favorite": 4504,
-        "coin": 21819,
-        "share": 671,
-        "like": 44435
+        "favorite": 4505,
+        "coin": 21829,
+        "share": 673,
+        "like": 44467
       }
     },
     {
@@ -1975,13 +1975,13 @@
       "duration": 1341,
       "pubdate": "2025-04-15T02:00:00Z",
       "stat": {
-        "view": 2306711,
-        "danmaku": 16414,
+        "view": 2309050,
+        "danmaku": 16431,
         "reply": 4376,
-        "favorite": 7726,
-        "coin": 27863,
-        "share": 2227,
-        "like": 56836
+        "favorite": 7728,
+        "coin": 27877,
+        "share": 2229,
+        "like": 56876
       }
     },
     {
@@ -1997,13 +1997,13 @@
       "duration": 1388,
       "pubdate": "2025-04-17T02:00:00Z",
       "stat": {
-        "view": 2182054,
-        "danmaku": 15015,
-        "reply": 2938,
-        "favorite": 5338,
-        "coin": 20470,
-        "share": 844,
-        "like": 46779
+        "view": 2184213,
+        "danmaku": 15024,
+        "reply": 2940,
+        "favorite": 5343,
+        "coin": 20478,
+        "share": 845,
+        "like": 46801
       }
     },
     {
@@ -2019,13 +2019,13 @@
       "duration": 1377,
       "pubdate": "2025-04-19T02:00:00Z",
       "stat": {
-        "view": 2096220,
-        "danmaku": 10776,
-        "reply": 2385,
-        "favorite": 4743,
-        "coin": 20821,
+        "view": 2098277,
+        "danmaku": 10779,
+        "reply": 2387,
+        "favorite": 4745,
+        "coin": 20823,
         "share": 673,
-        "like": 45836
+        "like": 45859
       }
     },
     {
@@ -2041,13 +2041,13 @@
       "duration": 1340,
       "pubdate": "2025-04-21T02:00:00Z",
       "stat": {
-        "view": 2035696,
-        "danmaku": 14127,
-        "reply": 1858,
-        "favorite": 4682,
-        "coin": 19072,
-        "share": 678,
-        "like": 42866
+        "view": 2037686,
+        "danmaku": 14133,
+        "reply": 1860,
+        "favorite": 4686,
+        "coin": 19083,
+        "share": 679,
+        "like": 42897
       }
     },
     {
@@ -2063,13 +2063,13 @@
       "duration": 1330,
       "pubdate": "2025-04-23T02:00:00Z",
       "stat": {
-        "view": 2055257,
-        "danmaku": 14119,
-        "reply": 2159,
-        "favorite": 4632,
-        "coin": 19256,
+        "view": 2057289,
+        "danmaku": 14127,
+        "reply": 2160,
+        "favorite": 4640,
+        "coin": 19262,
         "share": 606,
-        "like": 42945
+        "like": 42971
       }
     },
     {
@@ -2085,13 +2085,13 @@
       "duration": 1322,
       "pubdate": "2025-04-25T02:00:00Z",
       "stat": {
-        "view": 2001965,
-        "danmaku": 14915,
+        "view": 2003964,
+        "danmaku": 14927,
         "reply": 2195,
-        "favorite": 4339,
-        "coin": 18843,
+        "favorite": 4346,
+        "coin": 18847,
         "share": 587,
-        "like": 42519
+        "like": 42543
       }
     },
     {
@@ -2107,13 +2107,13 @@
       "duration": 1324,
       "pubdate": "2025-04-27T02:00:00Z",
       "stat": {
-        "view": 2190707,
-        "danmaku": 16185,
+        "view": 2192840,
+        "danmaku": 16199,
         "reply": 2651,
-        "favorite": 5143,
-        "coin": 20457,
+        "favorite": 5144,
+        "coin": 20461,
         "share": 875,
-        "like": 44672
+        "like": 44695
       }
     },
     {
@@ -2129,13 +2129,13 @@
       "duration": 1386,
       "pubdate": "2025-04-29T02:00:00Z",
       "stat": {
-        "view": 2156792,
-        "danmaku": 13298,
-        "reply": 2086,
-        "favorite": 4489,
+        "view": 2158852,
+        "danmaku": 13304,
+        "reply": 2087,
+        "favorite": 4491,
         "coin": 19086,
         "share": 578,
-        "like": 43174
+        "like": 43196
       }
     },
     {
@@ -2151,13 +2151,13 @@
       "duration": 1340,
       "pubdate": "2025-05-01T02:00:00Z",
       "stat": {
-        "view": 2070898,
-        "danmaku": 14338,
+        "view": 2072865,
+        "danmaku": 14345,
         "reply": 2478,
-        "favorite": 4376,
-        "coin": 19277,
+        "favorite": 4378,
+        "coin": 19279,
         "share": 681,
-        "like": 42931
+        "like": 42956
       }
     },
     {
@@ -2173,13 +2173,13 @@
       "duration": 1432,
       "pubdate": "2025-05-03T02:00:08Z",
       "stat": {
-        "view": 2275852,
-        "danmaku": 23731,
+        "view": 2277951,
+        "danmaku": 23751,
         "reply": 2875,
-        "favorite": 6017,
-        "coin": 22887,
+        "favorite": 6020,
+        "coin": 22891,
         "share": 1225,
-        "like": 49608
+        "like": 49634
       }
     },
     {
@@ -2195,13 +2195,13 @@
       "duration": 1302,
       "pubdate": "2025-05-05T02:00:00Z",
       "stat": {
-        "view": 2290480,
-        "danmaku": 21673,
+        "view": 2292583,
+        "danmaku": 21689,
         "reply": 3177,
-        "favorite": 5797,
-        "coin": 23544,
+        "favorite": 5800,
+        "coin": 23553,
         "share": 1561,
-        "like": 51407
+        "like": 51440
       }
     },
     {
@@ -2217,13 +2217,13 @@
       "duration": 1429,
       "pubdate": "2025-05-07T02:00:00Z",
       "stat": {
-        "view": 2788257,
-        "danmaku": 27434,
-        "reply": 4012,
-        "favorite": 11033,
-        "coin": 65791,
-        "share": 5404,
-        "like": 79416
+        "view": 2790808,
+        "danmaku": 27459,
+        "reply": 4011,
+        "favorite": 11040,
+        "coin": 65813,
+        "share": 5408,
+        "like": 79469
       }
     },
     {
@@ -2239,13 +2239,13 @@
       "duration": 1503,
       "pubdate": "2025-05-09T02:00:00Z",
       "stat": {
-        "view": 2426846,
-        "danmaku": 22988,
-        "reply": 3482,
-        "favorite": 6095,
-        "coin": 27491,
+        "view": 2429090,
+        "danmaku": 23013,
+        "reply": 3484,
+        "favorite": 6101,
+        "coin": 27501,
         "share": 1128,
-        "like": 53440
+        "like": 53471
       }
     },
     {
@@ -2261,13 +2261,13 @@
       "duration": 1268,
       "pubdate": "2025-05-11T02:00:00Z",
       "stat": {
-        "view": 2238606,
-        "danmaku": 19917,
+        "view": 2240510,
+        "danmaku": 19934,
         "reply": 3673,
-        "favorite": 5076,
-        "coin": 21419,
+        "favorite": 5080,
+        "coin": 21427,
         "share": 1036,
-        "like": 46092
+        "like": 46112
       }
     },
     {
@@ -2283,13 +2283,13 @@
       "duration": 1311,
       "pubdate": "2025-05-13T02:00:00Z",
       "stat": {
-        "view": 2024983,
-        "danmaku": 17837,
+        "view": 2026867,
+        "danmaku": 17845,
         "reply": 3291,
-        "favorite": 4522,
-        "coin": 19830,
+        "favorite": 4527,
+        "coin": 19839,
         "share": 891,
-        "like": 43542
+        "like": 43559
       }
     },
     {
@@ -2305,13 +2305,13 @@
       "duration": 1304,
       "pubdate": "2025-05-15T02:00:00Z",
       "stat": {
-        "view": 2780121,
-        "danmaku": 16350,
-        "reply": 3981,
-        "favorite": 7868,
-        "coin": 28306,
-        "share": 4433,
-        "like": 57914
+        "view": 2782422,
+        "danmaku": 16359,
+        "reply": 3982,
+        "favorite": 7869,
+        "coin": 28319,
+        "share": 4437,
+        "like": 57938
       }
     },
     {
@@ -2327,13 +2327,13 @@
       "duration": 1304,
       "pubdate": "2025-05-17T02:00:00Z",
       "stat": {
-        "view": 2195408,
-        "danmaku": 15298,
+        "view": 2197444,
+        "danmaku": 15306,
         "reply": 2663,
-        "favorite": 4868,
-        "coin": 21289,
-        "share": 827,
-        "like": 45593
+        "favorite": 4870,
+        "coin": 21300,
+        "share": 828,
+        "like": 45611
       }
     },
     {
@@ -2349,13 +2349,13 @@
       "duration": 1378,
       "pubdate": "2025-05-19T02:00:00Z",
       "stat": {
-        "view": 2324785,
-        "danmaku": 17221,
-        "reply": 3420,
-        "favorite": 5819,
-        "coin": 21015,
+        "view": 2326917,
+        "danmaku": 17228,
+        "reply": 3421,
+        "favorite": 5825,
+        "coin": 21019,
         "share": 1009,
-        "like": 45949
+        "like": 45968
       }
     },
     {
@@ -2371,13 +2371,13 @@
       "duration": 1334,
       "pubdate": "2025-05-21T02:00:00Z",
       "stat": {
-        "view": 2247595,
-        "danmaku": 16822,
+        "view": 2249719,
+        "danmaku": 16827,
         "reply": 2957,
-        "favorite": 5639,
-        "coin": 22541,
+        "favorite": 5645,
+        "coin": 22547,
         "share": 1306,
-        "like": 47077
+        "like": 47095
       }
     },
     {
@@ -2393,13 +2393,13 @@
       "duration": 1565,
       "pubdate": "2025-05-23T02:00:00Z",
       "stat": {
-        "view": 2391750,
-        "danmaku": 16823,
+        "view": 2394002,
+        "danmaku": 16827,
         "reply": 4127,
         "favorite": 5685,
-        "coin": 24369,
-        "share": 963,
-        "like": 49333
+        "coin": 24375,
+        "share": 964,
+        "like": 49356
       }
     },
     {
@@ -2415,13 +2415,13 @@
       "duration": 1582,
       "pubdate": "2025-05-25T02:00:00Z",
       "stat": {
-        "view": 6328375,
-        "danmaku": 46047,
-        "reply": 7774,
-        "favorite": 23515,
-        "coin": 62748,
-        "share": 12830,
-        "like": 117624
+        "view": 6334728,
+        "danmaku": 46085,
+        "reply": 7781,
+        "favorite": 23529,
+        "coin": 62782,
+        "share": 12845,
+        "like": 117685
       }
     },
     {
@@ -2437,13 +2437,13 @@
       "duration": 1453,
       "pubdate": "2025-05-27T02:00:12Z",
       "stat": {
-        "view": 2803356,
-        "danmaku": 19864,
-        "reply": 2494,
-        "favorite": 6282,
-        "coin": 23568,
+        "view": 2806262,
+        "danmaku": 19874,
+        "reply": 2495,
+        "favorite": 6301,
+        "coin": 23580,
         "share": 1205,
-        "like": 52611
+        "like": 52636
       }
     },
     {
@@ -2459,13 +2459,13 @@
       "duration": 1405,
       "pubdate": "2025-05-29T02:00:00Z",
       "stat": {
-        "view": 2432162,
-        "danmaku": 17439,
+        "view": 2434675,
+        "danmaku": 17446,
         "reply": 3649,
-        "favorite": 5490,
-        "coin": 22788,
-        "share": 1092,
-        "like": 48427
+        "favorite": 5492,
+        "coin": 22794,
+        "share": 1093,
+        "like": 48449
       }
     },
     {
@@ -2481,13 +2481,13 @@
       "duration": 1484,
       "pubdate": "2025-05-31T02:00:00Z",
       "stat": {
-        "view": 2829710,
-        "danmaku": 20979,
-        "reply": 3632,
-        "favorite": 6333,
-        "coin": 23526,
-        "share": 1475,
-        "like": 52909
+        "view": 2832820,
+        "danmaku": 20991,
+        "reply": 3640,
+        "favorite": 6337,
+        "coin": 23531,
+        "share": 1476,
+        "like": 52939
       }
     },
     {
@@ -2503,13 +2503,13 @@
       "duration": 1340,
       "pubdate": "2025-06-02T02:00:00Z",
       "stat": {
-        "view": 2411340,
-        "danmaku": 15794,
-        "reply": 3019,
-        "favorite": 4899,
-        "coin": 20238,
+        "view": 2414018,
+        "danmaku": 15797,
+        "reply": 3020,
+        "favorite": 4905,
+        "coin": 20242,
         "share": 794,
-        "like": 45183
+        "like": 45205
       }
     },
     {
@@ -2525,13 +2525,13 @@
       "duration": 1372,
       "pubdate": "2025-06-04T02:00:00Z",
       "stat": {
-        "view": 2285549,
-        "danmaku": 19153,
+        "view": 2287988,
+        "danmaku": 19169,
         "reply": 3537,
-        "favorite": 5065,
-        "coin": 20239,
-        "share": 1091,
-        "like": 44106
+        "favorite": 5072,
+        "coin": 20245,
+        "share": 1093,
+        "like": 44126
       }
     },
     {
@@ -2547,13 +2547,13 @@
       "duration": 1407,
       "pubdate": "2025-06-06T02:00:00Z",
       "stat": {
-        "view": 2157286,
-        "danmaku": 14306,
-        "reply": 3089,
-        "favorite": 4589,
-        "coin": 18454,
+        "view": 2159614,
+        "danmaku": 14323,
+        "reply": 3090,
+        "favorite": 4594,
+        "coin": 18459,
         "share": 652,
-        "like": 43382
+        "like": 43402
       }
     },
     {
@@ -2569,13 +2569,13 @@
       "duration": 1359,
       "pubdate": "2025-06-08T02:00:00Z",
       "stat": {
-        "view": 2040599,
-        "danmaku": 13647,
-        "reply": 2728,
-        "favorite": 4337,
+        "view": 2042842,
+        "danmaku": 13655,
+        "reply": 2731,
+        "favorite": 4340,
         "coin": 16931,
-        "share": 625,
-        "like": 40404
+        "share": 626,
+        "like": 40426
       }
     },
     {
@@ -2591,13 +2591,13 @@
       "duration": 1552,
       "pubdate": "2025-06-10T02:00:00Z",
       "stat": {
-        "view": 2043127,
-        "danmaku": 17413,
-        "reply": 2766,
-        "favorite": 4821,
-        "coin": 21629,
+        "view": 2045304,
+        "danmaku": 17422,
+        "reply": 2767,
+        "favorite": 4825,
+        "coin": 21636,
         "share": 713,
-        "like": 46947
+        "like": 46973
       }
     },
     {
@@ -2613,13 +2613,13 @@
       "duration": 1423,
       "pubdate": "2025-06-12T02:00:00Z",
       "stat": {
-        "view": 2074530,
-        "danmaku": 22444,
-        "reply": 2930,
-        "favorite": 4588,
-        "coin": 17686,
-        "share": 839,
-        "like": 41953
+        "view": 2076639,
+        "danmaku": 22451,
+        "reply": 2931,
+        "favorite": 4589,
+        "coin": 17691,
+        "share": 840,
+        "like": 41974
       }
     },
     {
@@ -2635,13 +2635,13 @@
       "duration": 1380,
       "pubdate": "2025-06-14T02:00:00Z",
       "stat": {
-        "view": 2020664,
-        "danmaku": 15678,
-        "reply": 2815,
-        "favorite": 4394,
-        "coin": 18244,
+        "view": 2022833,
+        "danmaku": 15688,
+        "reply": 2816,
+        "favorite": 4395,
+        "coin": 18249,
         "share": 719,
-        "like": 40872
+        "like": 40888
       }
     },
     {
@@ -2657,13 +2657,13 @@
       "duration": 1368,
       "pubdate": "2025-06-16T02:00:00Z",
       "stat": {
-        "view": 2022241,
-        "danmaku": 15724,
+        "view": 2024393,
+        "danmaku": 15739,
         "reply": 2902,
         "favorite": 4562,
-        "coin": 19769,
+        "coin": 19773,
         "share": 762,
-        "like": 42734
+        "like": 42751
       }
     },
     {
@@ -2679,13 +2679,13 @@
       "duration": 1278,
       "pubdate": "2025-06-18T02:00:00Z",
       "stat": {
-        "view": 2013236,
-        "danmaku": 15666,
+        "view": 2015324,
+        "danmaku": 15671,
         "reply": 2931,
-        "favorite": 4432,
-        "coin": 20598,
+        "favorite": 4434,
+        "coin": 20602,
         "share": 649,
-        "like": 44366
+        "like": 44385
       }
     },
     {
@@ -2701,13 +2701,13 @@
       "duration": 1323,
       "pubdate": "2025-06-20T02:00:00Z",
       "stat": {
-        "view": 2573544,
-        "danmaku": 19769,
-        "reply": 4490,
-        "favorite": 7314,
-        "coin": 27099,
-        "share": 3272,
-        "like": 54514
+        "view": 2576084,
+        "danmaku": 19787,
+        "reply": 4492,
+        "favorite": 7320,
+        "coin": 27109,
+        "share": 3273,
+        "like": 54542
       }
     },
     {
@@ -2723,13 +2723,13 @@
       "duration": 1420,
       "pubdate": "2025-06-22T02:00:00Z",
       "stat": {
-        "view": 2058248,
-        "danmaku": 16641,
+        "view": 2060452,
+        "danmaku": 16649,
         "reply": 2848,
-        "favorite": 4576,
-        "coin": 20271,
-        "share": 755,
-        "like": 44343
+        "favorite": 4575,
+        "coin": 20276,
+        "share": 756,
+        "like": 44367
       }
     },
     {
@@ -2745,13 +2745,13 @@
       "duration": 1389,
       "pubdate": "2025-06-24T02:00:00Z",
       "stat": {
-        "view": 2283313,
-        "danmaku": 37721,
-        "reply": 4877,
-        "favorite": 5262,
-        "coin": 19161,
-        "share": 2707,
-        "like": 46507
+        "view": 2285773,
+        "danmaku": 37732,
+        "reply": 4886,
+        "favorite": 5267,
+        "coin": 19166,
+        "share": 2708,
+        "like": 46529
       }
     },
     {
@@ -2767,13 +2767,13 @@
       "duration": 1394,
       "pubdate": "2025-06-26T02:00:00Z",
       "stat": {
-        "view": 2095405,
-        "danmaku": 16226,
-        "reply": 3606,
-        "favorite": 4583,
-        "coin": 19127,
+        "view": 2097767,
+        "danmaku": 16231,
+        "reply": 3603,
+        "favorite": 4585,
+        "coin": 19132,
         "share": 831,
-        "like": 43583
+        "like": 43605
       }
     },
     {
@@ -2789,13 +2789,13 @@
       "duration": 1332,
       "pubdate": "2025-06-28T02:00:00Z",
       "stat": {
-        "view": 2017263,
-        "danmaku": 16343,
-        "reply": 2734,
-        "favorite": 4398,
-        "coin": 18570,
+        "view": 2019453,
+        "danmaku": 16348,
+        "reply": 2736,
+        "favorite": 4401,
+        "coin": 18572,
         "share": 779,
-        "like": 42382
+        "like": 42404
       }
     },
     {
@@ -2811,13 +2811,13 @@
       "duration": 1282,
       "pubdate": "2025-06-30T02:00:00Z",
       "stat": {
-        "view": 2172169,
-        "danmaku": 17704,
-        "reply": 3339,
-        "favorite": 4940,
-        "coin": 19811,
+        "view": 2174402,
+        "danmaku": 17710,
+        "reply": 3340,
+        "favorite": 4948,
+        "coin": 19813,
         "share": 1070,
-        "like": 44697
+        "like": 44714
       }
     },
     {
@@ -2833,13 +2833,13 @@
       "duration": 1662,
       "pubdate": "2025-07-02T02:00:00Z",
       "stat": {
-        "view": 2259213,
-        "danmaku": 28224,
-        "reply": 4186,
+        "view": 2261546,
+        "danmaku": 28241,
+        "reply": 4188,
         "favorite": 6043,
-        "coin": 20661,
-        "share": 2063,
-        "like": 47325
+        "coin": 20663,
+        "share": 2064,
+        "like": 47342
       }
     },
     {
@@ -2855,13 +2855,13 @@
       "duration": 1389,
       "pubdate": "2025-07-04T02:00:00Z",
       "stat": {
-        "view": 2393415,
-        "danmaku": 21051,
-        "reply": 4132,
+        "view": 2395822,
+        "danmaku": 21059,
+        "reply": 4133,
         "favorite": 6901,
-        "coin": 29538,
-        "share": 1833,
-        "like": 59411
+        "coin": 29557,
+        "share": 1835,
+        "like": 59438
       }
     },
     {
@@ -2877,13 +2877,13 @@
       "duration": 1330,
       "pubdate": "2025-07-06T02:00:00Z",
       "stat": {
-        "view": 2043914,
-        "danmaku": 15589,
+        "view": 2046019,
+        "danmaku": 15603,
         "reply": 2922,
-        "favorite": 5026,
-        "coin": 21773,
-        "share": 893,
-        "like": 45159
+        "favorite": 5027,
+        "coin": 21783,
+        "share": 895,
+        "like": 45188
       }
     },
     {
@@ -2899,13 +2899,13 @@
       "duration": 1476,
       "pubdate": "2025-07-08T02:00:30Z",
       "stat": {
-        "view": 1917072,
-        "danmaku": 13836,
-        "reply": 3128,
-        "favorite": 4851,
-        "coin": 15905,
-        "share": 652,
-        "like": 39699
+        "view": 1919335,
+        "danmaku": 13843,
+        "reply": 3065,
+        "favorite": 4855,
+        "coin": 15910,
+        "share": 653,
+        "like": 39723
       }
     },
     {
@@ -2921,13 +2921,13 @@
       "duration": 1356,
       "pubdate": "2025-07-10T02:00:00Z",
       "stat": {
-        "view": 2019525,
-        "danmaku": 18869,
-        "reply": 3255,
-        "favorite": 5928,
-        "coin": 21163,
-        "share": 2333,
-        "like": 45617
+        "view": 2021752,
+        "danmaku": 18874,
+        "reply": 3256,
+        "favorite": 5935,
+        "coin": 21179,
+        "share": 2338,
+        "like": 45644
       }
     },
     {
@@ -2943,13 +2943,13 @@
       "duration": 747,
       "pubdate": "2025-07-12T02:00:00Z",
       "stat": {
-        "view": 1683769,
-        "danmaku": 6545,
+        "view": 1685644,
+        "danmaku": 6548,
         "reply": 1697,
-        "favorite": 3736,
-        "coin": 17112,
+        "favorite": 3740,
+        "coin": 17120,
         "share": 725,
-        "like": 39341
+        "like": 39364
       }
     },
     {
@@ -2965,13 +2965,13 @@
       "duration": 755,
       "pubdate": "2025-07-14T02:00:00Z",
       "stat": {
-        "view": 1852387,
-        "danmaku": 9437,
+        "view": 1854212,
+        "danmaku": 9439,
         "reply": 2809,
-        "favorite": 3959,
-        "coin": 16626,
-        "share": 641,
-        "like": 40103
+        "favorite": 3960,
+        "coin": 16636,
+        "share": 642,
+        "like": 40125
       }
     },
     {
@@ -2987,13 +2987,13 @@
       "duration": 707,
       "pubdate": "2025-07-16T02:00:00Z",
       "stat": {
-        "view": 1778533,
-        "danmaku": 9420,
+        "view": 1780358,
+        "danmaku": 9424,
         "reply": 2814,
         "favorite": 4059,
-        "coin": 24780,
-        "share": 559,
-        "like": 43750
+        "coin": 24788,
+        "share": 560,
+        "like": 43771
       }
     },
     {
@@ -3009,13 +3009,13 @@
       "duration": 1319,
       "pubdate": "2025-07-18T02:00:00Z",
       "stat": {
-        "view": 2070322,
-        "danmaku": 23003,
+        "view": 2072308,
+        "danmaku": 23023,
         "reply": 3992,
-        "favorite": 9768,
-        "coin": 83492,
-        "share": 1536,
-        "like": 79515
+        "favorite": 9772,
+        "coin": 83528,
+        "share": 1537,
+        "like": 79552
       }
     },
     {
@@ -3031,13 +3031,13 @@
       "duration": 1374,
       "pubdate": "2025-07-20T02:00:00Z",
       "stat": {
-        "view": 1837720,
-        "danmaku": 15057,
-        "reply": 3481,
-        "favorite": 4225,
-        "coin": 17531,
+        "view": 1839707,
+        "danmaku": 15072,
+        "reply": 3483,
+        "favorite": 4232,
+        "coin": 17541,
         "share": 636,
-        "like": 41706
+        "like": 41735
       }
     },
     {
@@ -3053,13 +3053,13 @@
       "duration": 1282,
       "pubdate": "2025-07-22T02:00:00Z",
       "stat": {
-        "view": 1990537,
-        "danmaku": 12042,
-        "reply": 2895,
-        "favorite": 4680,
+        "view": 1992589,
+        "danmaku": 12052,
+        "reply": 2898,
+        "favorite": 4678,
         "coin": 19059,
         "share": 684,
-        "like": 42704
+        "like": 42718
       }
     },
     {
@@ -3075,13 +3075,13 @@
       "duration": 1275,
       "pubdate": "2025-07-24T02:00:00Z",
       "stat": {
-        "view": 1850738,
-        "danmaku": 10306,
-        "reply": 2420,
-        "favorite": 4075,
-        "coin": 17573,
+        "view": 1852617,
+        "danmaku": 10313,
+        "reply": 2421,
+        "favorite": 4078,
+        "coin": 17577,
         "share": 565,
-        "like": 39057
+        "like": 39077
       }
     },
     {
@@ -3097,13 +3097,13 @@
       "duration": 1523,
       "pubdate": "2025-07-26T02:05:29Z",
       "stat": {
-        "view": 2586457,
-        "danmaku": 17562,
-        "reply": 3717,
-        "favorite": 7322,
-        "coin": 22389,
-        "share": 2514,
-        "like": 50440
+        "view": 2590703,
+        "danmaku": 17607,
+        "reply": 3721,
+        "favorite": 7329,
+        "coin": 22394,
+        "share": 2517,
+        "like": 50481
       }
     },
     {
@@ -3119,13 +3119,13 @@
       "duration": 1256,
       "pubdate": "2025-07-28T02:00:03Z",
       "stat": {
-        "view": 2015505,
-        "danmaku": 12902,
+        "view": 2017908,
+        "danmaku": 12910,
         "reply": 2984,
-        "favorite": 4513,
-        "coin": 18806,
+        "favorite": 4515,
+        "coin": 18808,
         "share": 849,
-        "like": 41896
+        "like": 41915
       }
     },
     {
@@ -3141,13 +3141,13 @@
       "duration": 1301,
       "pubdate": "2025-07-30T02:00:00Z",
       "stat": {
-        "view": 2120343,
-        "danmaku": 12063,
-        "reply": 3342,
-        "favorite": 4626,
-        "coin": 20373,
+        "view": 2122667,
+        "danmaku": 12074,
+        "reply": 3341,
+        "favorite": 4629,
+        "coin": 20376,
         "share": 684,
-        "like": 43968
+        "like": 43986
       }
     },
     {
@@ -3163,13 +3163,13 @@
       "duration": 1374,
       "pubdate": "2025-08-01T02:00:00Z",
       "stat": {
-        "view": 2086619,
-        "danmaku": 17914,
-        "reply": 3270,
+        "view": 2088974,
+        "danmaku": 17924,
+        "reply": 3271,
         "favorite": 5713,
-        "coin": 25663,
-        "share": 1107,
-        "like": 49460
+        "coin": 25673,
+        "share": 1108,
+        "like": 49479
       }
     },
     {
@@ -3185,13 +3185,13 @@
       "duration": 1362,
       "pubdate": "2025-08-03T02:00:27Z",
       "stat": {
-        "view": 1889338,
-        "danmaku": 11315,
+        "view": 1892020,
+        "danmaku": 11320,
         "reply": 2601,
-        "favorite": 4473,
-        "coin": 16653,
+        "favorite": 4482,
+        "coin": 16661,
         "share": 626,
-        "like": 40114
+        "like": 40140
       }
     },
     {
@@ -3207,13 +3207,13 @@
       "duration": 1250,
       "pubdate": "2025-08-05T02:00:00Z",
       "stat": {
-        "view": 1831210,
-        "danmaku": 13349,
-        "reply": 2584,
-        "favorite": 4206,
-        "coin": 16575,
+        "view": 1833428,
+        "danmaku": 13359,
+        "reply": 2587,
+        "favorite": 4210,
+        "coin": 16581,
         "share": 648,
-        "like": 38069
+        "like": 38086
       }
     },
     {
@@ -3229,13 +3229,13 @@
       "duration": 1548,
       "pubdate": "2025-08-07T02:00:00Z",
       "stat": {
-        "view": 2066269,
-        "danmaku": 14173,
-        "reply": 2674,
-        "favorite": 5222,
-        "coin": 18315,
+        "view": 2068486,
+        "danmaku": 14182,
+        "reply": 2676,
+        "favorite": 5227,
+        "coin": 18321,
         "share": 967,
-        "like": 44905
+        "like": 44935
       }
     },
     {
@@ -3251,13 +3251,13 @@
       "duration": 1287,
       "pubdate": "2025-08-09T02:00:00Z",
       "stat": {
-        "view": 1888209,
-        "danmaku": 10783,
+        "view": 1890259,
+        "danmaku": 10793,
         "reply": 2597,
-        "favorite": 4170,
-        "coin": 16883,
+        "favorite": 4171,
+        "coin": 16892,
         "share": 630,
-        "like": 40516
+        "like": 40536
       }
     },
     {
@@ -3273,13 +3273,13 @@
       "duration": 1382,
       "pubdate": "2025-08-11T02:00:00Z",
       "stat": {
-        "view": 1776607,
-        "danmaku": 13725,
+        "view": 1778500,
+        "danmaku": 13730,
         "reply": 1890,
         "favorite": 3950,
-        "coin": 14478,
+        "coin": 14482,
         "share": 593,
-        "like": 37333
+        "like": 37354
       }
     },
     {
@@ -3295,13 +3295,13 @@
       "duration": 1365,
       "pubdate": "2025-08-13T02:00:00Z",
       "stat": {
-        "view": 1765921,
-        "danmaku": 14007,
+        "view": 1767854,
+        "danmaku": 14014,
         "reply": 2470,
-        "favorite": 4139,
-        "coin": 16461,
+        "favorite": 4137,
+        "coin": 16468,
         "share": 643,
-        "like": 39272
+        "like": 39297
       }
     },
     {
@@ -3317,13 +3317,13 @@
       "duration": 1285,
       "pubdate": "2025-08-15T02:00:00Z",
       "stat": {
-        "view": 1808109,
-        "danmaku": 12076,
-        "reply": 2929,
-        "favorite": 4411,
-        "coin": 16683,
-        "share": 798,
-        "like": 38583
+        "view": 1810033,
+        "danmaku": 12080,
+        "reply": 2930,
+        "favorite": 4418,
+        "coin": 16687,
+        "share": 799,
+        "like": 38609
       }
     },
     {
@@ -3339,13 +3339,13 @@
       "duration": 1539,
       "pubdate": "2025-08-17T02:00:00Z",
       "stat": {
-        "view": 2021721,
-        "danmaku": 16274,
+        "view": 2023766,
+        "danmaku": 16282,
         "reply": 2604,
-        "favorite": 4726,
-        "coin": 17103,
+        "favorite": 4728,
+        "coin": 17111,
         "share": 706,
-        "like": 43817
+        "like": 43840
       }
     },
     {
@@ -3361,13 +3361,13 @@
       "duration": 1264,
       "pubdate": "2025-08-19T02:00:00Z",
       "stat": {
-        "view": 1932357,
-        "danmaku": 12208,
-        "reply": 2879,
-        "favorite": 4962,
-        "coin": 24982,
+        "view": 1934495,
+        "danmaku": 12213,
+        "reply": 2881,
+        "favorite": 4968,
+        "coin": 24996,
         "share": 717,
-        "like": 49401
+        "like": 49425
       }
     },
     {
@@ -3383,13 +3383,13 @@
       "duration": 1309,
       "pubdate": "2025-08-21T02:00:59Z",
       "stat": {
-        "view": 1735815,
-        "danmaku": 12946,
-        "reply": 2510,
-        "favorite": 4111,
-        "coin": 17561,
+        "view": 1737789,
+        "danmaku": 12949,
+        "reply": 2514,
+        "favorite": 4117,
+        "coin": 17568,
         "share": 539,
-        "like": 39022
+        "like": 39044
       }
     },
     {
@@ -3405,13 +3405,13 @@
       "duration": 1465,
       "pubdate": "2025-08-23T02:00:00Z",
       "stat": {
-        "view": 1680885,
-        "danmaku": 10232,
+        "view": 1682746,
+        "danmaku": 10233,
         "reply": 2790,
-        "favorite": 3998,
-        "coin": 15691,
+        "favorite": 3999,
+        "coin": 15698,
         "share": 536,
-        "like": 37038
+        "like": 37059
       }
     },
     {
@@ -3427,13 +3427,13 @@
       "duration": 1305,
       "pubdate": "2025-08-25T02:00:00Z",
       "stat": {
-        "view": 1692860,
-        "danmaku": 11737,
+        "view": 1694741,
+        "danmaku": 11742,
         "reply": 2554,
-        "favorite": 3959,
-        "coin": 17751,
-        "share": 502,
-        "like": 39179
+        "favorite": 3961,
+        "coin": 17759,
+        "share": 504,
+        "like": 39198
       }
     },
     {
@@ -3449,13 +3449,13 @@
       "duration": 1377,
       "pubdate": "2025-08-27T02:00:00Z",
       "stat": {
-        "view": 3103892,
-        "danmaku": 23275,
-        "reply": 4909,
-        "favorite": 9710,
-        "coin": 23242,
-        "share": 4468,
-        "like": 60039
+        "view": 3107950,
+        "danmaku": 23307,
+        "reply": 4910,
+        "favorite": 9722,
+        "coin": 23251,
+        "share": 4469,
+        "like": 60069
       }
     },
     {
@@ -3471,13 +3471,13 @@
       "duration": 1340,
       "pubdate": "2025-08-29T02:00:00Z",
       "stat": {
-        "view": 1942548,
-        "danmaku": 19878,
-        "reply": 3722,
-        "favorite": 4716,
-        "coin": 18510,
+        "view": 1944814,
+        "danmaku": 19888,
+        "reply": 3723,
+        "favorite": 4725,
+        "coin": 18518,
         "share": 1046,
-        "like": 41737
+        "like": 41753
       }
     },
     {
@@ -3493,13 +3493,13 @@
       "duration": 1439,
       "pubdate": "2025-08-31T02:00:00Z",
       "stat": {
-        "view": 1917215,
-        "danmaku": 16283,
-        "reply": 3658,
-        "favorite": 5236,
-        "coin": 17748,
-        "share": 1152,
-        "like": 42398
+        "view": 1919422,
+        "danmaku": 16288,
+        "reply": 3661,
+        "favorite": 5241,
+        "coin": 17759,
+        "share": 1154,
+        "like": 42426
       }
     },
     {
@@ -3515,13 +3515,13 @@
       "duration": 1322,
       "pubdate": "2025-09-02T02:00:00Z",
       "stat": {
-        "view": 1791789,
-        "danmaku": 15272,
-        "reply": 3305,
-        "favorite": 4304,
-        "coin": 16066,
+        "view": 1793847,
+        "danmaku": 15276,
+        "reply": 3306,
+        "favorite": 4303,
+        "coin": 16074,
         "share": 748,
-        "like": 37934
+        "like": 37957
       }
     },
     {
@@ -3537,13 +3537,13 @@
       "duration": 1451,
       "pubdate": "2025-09-04T02:00:00Z",
       "stat": {
-        "view": 1710132,
-        "danmaku": 16051,
-        "reply": 2660,
-        "favorite": 3938,
-        "coin": 14823,
+        "view": 1712067,
+        "danmaku": 16055,
+        "reply": 2661,
+        "favorite": 3944,
+        "coin": 14831,
         "share": 579,
-        "like": 36544
+        "like": 36568
       }
     },
     {
@@ -3559,13 +3559,13 @@
       "duration": 1285,
       "pubdate": "2025-09-06T02:00:00Z",
       "stat": {
-        "view": 1833643,
-        "danmaku": 17139,
-        "reply": 3154,
-        "favorite": 4155,
-        "coin": 17643,
+        "view": 1835505,
+        "danmaku": 17150,
+        "reply": 3155,
+        "favorite": 4157,
+        "coin": 17653,
         "share": 585,
-        "like": 39025
+        "like": 39040
       }
     },
     {
@@ -3581,13 +3581,13 @@
       "duration": 1269,
       "pubdate": "2025-09-08T02:00:00Z",
       "stat": {
-        "view": 1725140,
-        "danmaku": 17700,
+        "view": 1727026,
+        "danmaku": 17711,
         "reply": 3370,
-        "favorite": 4097,
-        "coin": 16274,
+        "favorite": 4102,
+        "coin": 16283,
         "share": 784,
-        "like": 37097
+        "like": 37122
       }
     },
     {
@@ -3603,13 +3603,13 @@
       "duration": 1402,
       "pubdate": "2025-09-10T02:00:00Z",
       "stat": {
-        "view": 1789257,
-        "danmaku": 18185,
+        "view": 1791117,
+        "danmaku": 18191,
         "reply": 3627,
-        "favorite": 4450,
-        "coin": 15031,
+        "favorite": 4455,
+        "coin": 15035,
         "share": 1066,
-        "like": 37895
+        "like": 37924
       }
     },
     {
@@ -3625,13 +3625,13 @@
       "duration": 1318,
       "pubdate": "2025-09-12T02:00:00Z",
       "stat": {
-        "view": 1684530,
-        "danmaku": 15919,
-        "reply": 3495,
-        "favorite": 4019,
-        "coin": 15263,
-        "share": 707,
-        "like": 36842
+        "view": 1686331,
+        "danmaku": 15932,
+        "reply": 3497,
+        "favorite": 4016,
+        "coin": 15269,
+        "share": 708,
+        "like": 36859
       }
     },
     {
@@ -3647,13 +3647,13 @@
       "duration": 1350,
       "pubdate": "2025-09-14T01:59:46Z",
       "stat": {
-        "view": 1800527,
-        "danmaku": 14681,
+        "view": 1802443,
+        "danmaku": 14686,
         "reply": 2960,
-        "favorite": 5025,
-        "coin": 17895,
-        "share": 1167,
-        "like": 41690
+        "favorite": 5029,
+        "coin": 17899,
+        "share": 1168,
+        "like": 41711
       }
     },
     {
@@ -3669,13 +3669,13 @@
       "duration": 1349,
       "pubdate": "2025-09-16T02:00:00Z",
       "stat": {
-        "view": 2029007,
-        "danmaku": 15347,
-        "reply": 3323,
-        "favorite": 5534,
-        "coin": 19124,
+        "view": 2031173,
+        "danmaku": 15359,
+        "reply": 3327,
+        "favorite": 5533,
+        "coin": 19128,
         "share": 1367,
-        "like": 44436
+        "like": 44463
       }
     },
     {
@@ -3691,13 +3691,13 @@
       "duration": 1451,
       "pubdate": "2025-09-18T02:00:00Z",
       "stat": {
-        "view": 1998761,
-        "danmaku": 17728,
-        "reply": 3546,
-        "favorite": 5492,
-        "coin": 20284,
+        "view": 2000850,
+        "danmaku": 17744,
+        "reply": 3550,
+        "favorite": 5497,
+        "coin": 20288,
         "share": 1790,
-        "like": 44976
+        "like": 44998
       }
     },
     {
@@ -3713,13 +3713,13 @@
       "duration": 1435,
       "pubdate": "2025-09-20T02:00:00Z",
       "stat": {
-        "view": 1897285,
-        "danmaku": 20103,
-        "reply": 3825,
-        "favorite": 4927,
+        "view": 1899409,
+        "danmaku": 20109,
+        "reply": 3826,
+        "favorite": 4926,
         "coin": 15801,
         "share": 1509,
-        "like": 39448
+        "like": 39461
       }
     },
     {
@@ -3735,13 +3735,13 @@
       "duration": 1400,
       "pubdate": "2025-09-22T02:00:00Z",
       "stat": {
-        "view": 1875473,
-        "danmaku": 18836,
-        "reply": 3258,
-        "favorite": 4921,
-        "coin": 16217,
+        "view": 1877489,
+        "danmaku": 18841,
+        "reply": 3260,
+        "favorite": 4926,
+        "coin": 16221,
         "share": 1276,
-        "like": 39983
+        "like": 40000
       }
     },
     {
@@ -3757,13 +3757,13 @@
       "duration": 1316,
       "pubdate": "2025-09-24T02:00:00Z",
       "stat": {
-        "view": 1701722,
-        "danmaku": 9465,
-        "reply": 3100,
-        "favorite": 3790,
-        "coin": 15230,
-        "share": 491,
-        "like": 36273
+        "view": 1703516,
+        "danmaku": 9466,
+        "reply": 3101,
+        "favorite": 3791,
+        "coin": 15232,
+        "share": 492,
+        "like": 36285
       }
     },
     {
@@ -3779,13 +3779,13 @@
       "duration": 1340,
       "pubdate": "2025-09-26T02:00:00Z",
       "stat": {
-        "view": 1675577,
-        "danmaku": 10624,
-        "reply": 2919,
-        "favorite": 4487,
-        "coin": 19942,
+        "view": 1677292,
+        "danmaku": 10627,
+        "reply": 2920,
+        "favorite": 4484,
+        "coin": 19945,
         "share": 559,
-        "like": 43298
+        "like": 43315
       }
     },
     {
@@ -3801,13 +3801,13 @@
       "duration": 1381,
       "pubdate": "2025-09-28T02:00:37Z",
       "stat": {
-        "view": 1818536,
-        "danmaku": 13783,
-        "reply": 3835,
-        "favorite": 5025,
-        "coin": 17129,
+        "view": 1820271,
+        "danmaku": 13787,
+        "reply": 3837,
+        "favorite": 5033,
+        "coin": 17135,
         "share": 839,
-        "like": 41962
+        "like": 41979
       }
     },
     {
@@ -3823,13 +3823,13 @@
       "duration": 1345,
       "pubdate": "2025-09-30T02:00:19Z",
       "stat": {
-        "view": 1647792,
-        "danmaku": 13758,
+        "view": 1649486,
+        "danmaku": 13764,
         "reply": 3369,
-        "favorite": 4100,
+        "favorite": 4102,
         "coin": 15646,
         "share": 678,
-        "like": 37051
+        "like": 37066
       }
     },
     {
@@ -3845,13 +3845,13 @@
       "duration": 1383,
       "pubdate": "2025-10-02T02:00:48Z",
       "stat": {
-        "view": 1760165,
-        "danmaku": 15750,
-        "reply": 3656,
-        "favorite": 4733,
-        "coin": 15747,
-        "share": 1160,
-        "like": 39339
+        "view": 1762022,
+        "danmaku": 15764,
+        "reply": 3657,
+        "favorite": 4741,
+        "coin": 15753,
+        "share": 1164,
+        "like": 39352
       }
     },
     {
@@ -3867,13 +3867,13 @@
       "duration": 1379,
       "pubdate": "2025-10-04T02:00:00Z",
       "stat": {
-        "view": 1698419,
-        "danmaku": 15199,
+        "view": 1700128,
+        "danmaku": 15209,
         "reply": 3513,
-        "favorite": 4134,
+        "favorite": 4137,
         "coin": 15054,
         "share": 784,
-        "like": 37350
+        "like": 37356
       }
     },
     {
@@ -3889,13 +3889,13 @@
       "duration": 1327,
       "pubdate": "2025-10-06T02:00:23Z",
       "stat": {
-        "view": 1626815,
-        "danmaku": 10218,
+        "view": 1628457,
+        "danmaku": 10221,
         "reply": 2675,
-        "favorite": 3663,
-        "coin": 15458,
+        "favorite": 3669,
+        "coin": 15464,
         "share": 533,
-        "like": 36552
+        "like": 36560
       }
     },
     {
@@ -3911,13 +3911,13 @@
       "duration": 1338,
       "pubdate": "2025-10-08T02:00:00Z",
       "stat": {
-        "view": 1647227,
-        "danmaku": 16194,
-        "reply": 3061,
-        "favorite": 4169,
+        "view": 1648914,
+        "danmaku": 16208,
+        "reply": 3062,
+        "favorite": 4170,
         "coin": 14793,
-        "share": 780,
-        "like": 36214
+        "share": 781,
+        "like": 36225
       }
     },
     {
@@ -3933,13 +3933,13 @@
       "duration": 1254,
       "pubdate": "2025-10-10T02:00:00Z",
       "stat": {
-        "view": 1679336,
-        "danmaku": 10997,
+        "view": 1681048,
+        "danmaku": 11006,
         "reply": 3002,
-        "favorite": 3905,
-        "coin": 17527,
+        "favorite": 3906,
+        "coin": 17530,
         "share": 596,
-        "like": 38067
+        "like": 38089
       }
     },
     {
@@ -3955,13 +3955,13 @@
       "duration": 1475,
       "pubdate": "2025-10-12T02:00:00Z",
       "stat": {
-        "view": 1789498,
-        "danmaku": 12488,
-        "reply": 2910,
-        "favorite": 4219,
-        "coin": 15198,
+        "view": 1791319,
+        "danmaku": 12492,
+        "reply": 2912,
+        "favorite": 4221,
+        "coin": 15201,
         "share": 741,
-        "like": 38053
+        "like": 38077
       }
     },
     {
@@ -3977,13 +3977,13 @@
       "duration": 1283,
       "pubdate": "2025-10-14T02:00:00Z",
       "stat": {
-        "view": 1692114,
-        "danmaku": 15198,
-        "reply": 2935,
-        "favorite": 4003,
-        "coin": 15690,
+        "view": 1693855,
+        "danmaku": 15201,
+        "reply": 2936,
+        "favorite": 4010,
+        "coin": 15691,
         "share": 593,
-        "like": 37003
+        "like": 37025
       }
     },
     {
@@ -3999,13 +3999,13 @@
       "duration": 1481,
       "pubdate": "2025-10-16T02:00:00Z",
       "stat": {
-        "view": 1663711,
-        "danmaku": 11670,
+        "view": 1665523,
+        "danmaku": 11672,
         "reply": 2736,
-        "favorite": 4056,
-        "coin": 14686,
+        "favorite": 4059,
+        "coin": 14689,
         "share": 714,
-        "like": 35905
+        "like": 35926
       }
     },
     {
@@ -4021,13 +4021,13 @@
       "duration": 1328,
       "pubdate": "2025-10-18T02:00:00Z",
       "stat": {
-        "view": 1585862,
-        "danmaku": 9657,
-        "reply": 2376,
-        "favorite": 3738,
-        "coin": 15331,
+        "view": 1587473,
+        "danmaku": 9661,
+        "reply": 2377,
+        "favorite": 3742,
+        "coin": 15337,
         "share": 460,
-        "like": 34394
+        "like": 34415
       }
     },
     {
@@ -4043,13 +4043,13 @@
       "duration": 1327,
       "pubdate": "2025-10-20T02:00:00Z",
       "stat": {
-        "view": 1525193,
-        "danmaku": 9796,
+        "view": 1526756,
+        "danmaku": 9802,
         "reply": 3130,
-        "favorite": 3874,
-        "coin": 19686,
+        "favorite": 3883,
+        "coin": 19688,
         "share": 540,
-        "like": 39115
+        "like": 39129
       }
     },
     {
@@ -4065,13 +4065,13 @@
       "duration": 1400,
       "pubdate": "2025-10-22T02:00:00Z",
       "stat": {
-        "view": 1677037,
-        "danmaku": 14716,
+        "view": 1678672,
+        "danmaku": 14722,
         "reply": 3347,
-        "favorite": 4129,
-        "coin": 14435,
-        "share": 804,
-        "like": 36866
+        "favorite": 4131,
+        "coin": 14439,
+        "share": 805,
+        "like": 36883
       }
     },
     {
@@ -4087,13 +4087,13 @@
       "duration": 1245,
       "pubdate": "2025-10-24T02:00:00Z",
       "stat": {
-        "view": 1481644,
-        "danmaku": 12266,
+        "view": 1483189,
+        "danmaku": 12274,
         "reply": 2842,
         "favorite": 3520,
-        "coin": 14670,
-        "share": 520,
-        "like": 34066
+        "coin": 14674,
+        "share": 521,
+        "like": 34084
       }
     },
     {
@@ -4109,13 +4109,13 @@
       "duration": 1405,
       "pubdate": "2025-10-26T02:00:00Z",
       "stat": {
-        "view": 1863236,
-        "danmaku": 15498,
-        "reply": 3410,
-        "favorite": 5034,
-        "coin": 15800,
-        "share": 1191,
-        "like": 41081
+        "view": 1865203,
+        "danmaku": 15509,
+        "reply": 3411,
+        "favorite": 5040,
+        "coin": 15804,
+        "share": 1193,
+        "like": 41101
       }
     },
     {
@@ -4131,13 +4131,13 @@
       "duration": 1451,
       "pubdate": "2025-10-28T02:00:00Z",
       "stat": {
-        "view": 1680583,
-        "danmaku": 10269,
-        "reply": 2723,
-        "favorite": 4044,
-        "coin": 14556,
+        "view": 1682273,
+        "danmaku": 10270,
+        "reply": 2724,
+        "favorite": 4045,
+        "coin": 14562,
         "share": 643,
-        "like": 37486
+        "like": 37509
       }
     },
     {
@@ -4153,13 +4153,13 @@
       "duration": 1311,
       "pubdate": "2025-10-30T02:00:00Z",
       "stat": {
-        "view": 1612560,
-        "danmaku": 9226,
-        "reply": 2980,
-        "favorite": 4208,
-        "coin": 15129,
+        "view": 1614156,
+        "danmaku": 9234,
+        "reply": 2983,
+        "favorite": 4211,
+        "coin": 15137,
         "share": 806,
-        "like": 36018
+        "like": 36040
       }
     },
     {
@@ -4175,13 +4175,13 @@
       "duration": 1421,
       "pubdate": "2025-11-01T02:00:00Z",
       "stat": {
-        "view": 1599742,
-        "danmaku": 11251,
-        "reply": 2035,
-        "favorite": 3768,
-        "coin": 14543,
+        "view": 1601338,
+        "danmaku": 11259,
+        "reply": 2036,
+        "favorite": 3764,
+        "coin": 14549,
         "share": 485,
-        "like": 34618
+        "like": 34637
       }
     },
     {
@@ -4197,13 +4197,13 @@
       "duration": 1382,
       "pubdate": "2025-11-03T02:00:27Z",
       "stat": {
-        "view": 1579129,
-        "danmaku": 11488,
+        "view": 1580731,
+        "danmaku": 11496,
         "reply": 2895,
-        "favorite": 3745,
-        "coin": 14607,
+        "favorite": 3750,
+        "coin": 14608,
         "share": 554,
-        "like": 36051
+        "like": 36069
       }
     },
     {
@@ -4219,13 +4219,13 @@
       "duration": 1228,
       "pubdate": "2025-11-05T02:00:00Z",
       "stat": {
-        "view": 1557665,
-        "danmaku": 14376,
-        "reply": 2934,
-        "favorite": 3863,
+        "view": 1559349,
+        "danmaku": 14381,
+        "reply": 2935,
+        "favorite": 3869,
         "coin": 16825,
         "share": 592,
-        "like": 36548
+        "like": 36567
       }
     },
     {
@@ -4241,13 +4241,13 @@
       "duration": 1310,
       "pubdate": "2025-11-07T02:00:00Z",
       "stat": {
-        "view": 1493038,
-        "danmaku": 11668,
-        "reply": 2579,
-        "favorite": 3525,
-        "coin": 14174,
+        "view": 1494580,
+        "danmaku": 11675,
+        "reply": 2580,
+        "favorite": 3527,
+        "coin": 14176,
         "share": 540,
-        "like": 33015
+        "like": 33038
       }
     },
     {
@@ -4263,13 +4263,13 @@
       "duration": 1342,
       "pubdate": "2025-11-09T02:00:00Z",
       "stat": {
-        "view": 1604117,
-        "danmaku": 9902,
-        "reply": 2652,
-        "favorite": 3834,
+        "view": 1605707,
+        "danmaku": 9903,
+        "reply": 2653,
+        "favorite": 3839,
         "coin": 14409,
-        "share": 559,
-        "like": 34884
+        "share": 560,
+        "like": 34906
       }
     },
     {
@@ -4285,13 +4285,13 @@
       "duration": 1258,
       "pubdate": "2025-11-11T02:00:00Z",
       "stat": {
-        "view": 1516308,
-        "danmaku": 10071,
+        "view": 1517822,
+        "danmaku": 10074,
         "reply": 3158,
-        "favorite": 3639,
+        "favorite": 3634,
         "coin": 14984,
-        "share": 541,
-        "like": 34226
+        "share": 542,
+        "like": 34246
       }
     },
     {
@@ -4307,13 +4307,13 @@
       "duration": 1350,
       "pubdate": "2025-11-13T02:00:00Z",
       "stat": {
-        "view": 1550926,
-        "danmaku": 12808,
-        "reply": 2660,
-        "favorite": 3981,
-        "coin": 14485,
+        "view": 1552470,
+        "danmaku": 12811,
+        "reply": 2661,
+        "favorite": 3983,
+        "coin": 14487,
         "share": 661,
-        "like": 34225
+        "like": 34243
       }
     },
     {
@@ -4329,13 +4329,13 @@
       "duration": 1254,
       "pubdate": "2025-11-15T02:00:00Z",
       "stat": {
-        "view": 1555777,
-        "danmaku": 8057,
-        "reply": 2926,
-        "favorite": 4076,
-        "coin": 19065,
+        "view": 1557224,
+        "danmaku": 8060,
+        "reply": 2927,
+        "favorite": 4080,
+        "coin": 19066,
         "share": 561,
-        "like": 39932
+        "like": 39948
       }
     },
     {
@@ -4351,13 +4351,13 @@
       "duration": 659,
       "pubdate": "2025-11-17T02:00:00Z",
       "stat": {
-        "view": 1332984,
-        "danmaku": 6475,
-        "reply": 2783,
+        "view": 1334299,
+        "danmaku": 6477,
+        "reply": 2785,
         "favorite": 3318,
-        "coin": 18588,
+        "coin": 18589,
         "share": 379,
-        "like": 36894
+        "like": 36904
       }
     },
     {
@@ -4373,13 +4373,13 @@
       "duration": 734,
       "pubdate": "2025-11-19T02:00:00Z",
       "stat": {
-        "view": 1429748,
-        "danmaku": 6900,
+        "view": 1431086,
+        "danmaku": 6902,
         "reply": 2818,
-        "favorite": 3717,
-        "coin": 23318,
+        "favorite": 3715,
+        "coin": 23321,
         "share": 493,
-        "like": 39964
+        "like": 39976
       }
     },
     {
@@ -4395,13 +4395,13 @@
       "duration": 1363,
       "pubdate": "2025-11-21T02:00:00Z",
       "stat": {
-        "view": 1577094,
-        "danmaku": 7947,
+        "view": 1578558,
+        "danmaku": 7951,
         "reply": 3528,
-        "favorite": 3865,
+        "favorite": 3866,
         "coin": 14933,
         "share": 603,
-        "like": 36114
+        "like": 36128
       }
     },
     {
@@ -4417,13 +4417,13 @@
       "duration": 1396,
       "pubdate": "2025-11-23T02:00:00Z",
       "stat": {
-        "view": 1764264,
-        "danmaku": 14498,
+        "view": 1765897,
+        "danmaku": 14502,
         "reply": 5575,
-        "favorite": 6217,
-        "coin": 30871,
-        "share": 1522,
-        "like": 56271
+        "favorite": 6222,
+        "coin": 30878,
+        "share": 1523,
+        "like": 56297
       }
     },
     {
@@ -4439,13 +4439,13 @@
       "duration": 1383,
       "pubdate": "2025-11-25T02:00:00Z",
       "stat": {
-        "view": 1652904,
-        "danmaku": 10194,
-        "reply": 3137,
-        "favorite": 4008,
-        "coin": 15203,
-        "share": 595,
-        "like": 37907
+        "view": 1654522,
+        "danmaku": 10196,
+        "reply": 3138,
+        "favorite": 4013,
+        "coin": 15206,
+        "share": 596,
+        "like": 37927
       }
     },
     {
@@ -4461,13 +4461,13 @@
       "duration": 1338,
       "pubdate": "2025-11-27T02:00:00Z",
       "stat": {
-        "view": 1541283,
-        "danmaku": 10241,
+        "view": 1542796,
+        "danmaku": 10247,
         "reply": 2472,
         "favorite": 3640,
         "coin": 13797,
         "share": 568,
-        "like": 34082
+        "like": 34102
       }
     },
     {
@@ -4483,13 +4483,13 @@
       "duration": 1424,
       "pubdate": "2025-11-29T02:00:00Z",
       "stat": {
-        "view": 1654868,
-        "danmaku": 12314,
+        "view": 1656398,
+        "danmaku": 12337,
         "reply": 3277,
-        "favorite": 4196,
-        "coin": 14597,
+        "favorite": 4198,
+        "coin": 14601,
         "share": 575,
-        "like": 36512
+        "like": 36528
       }
     },
     {
@@ -4505,13 +4505,13 @@
       "duration": 1394,
       "pubdate": "2025-12-01T02:00:00Z",
       "stat": {
-        "view": 1785816,
-        "danmaku": 14960,
+        "view": 1787388,
+        "danmaku": 14971,
         "reply": 4194,
-        "favorite": 4712,
-        "coin": 15223,
-        "share": 937,
-        "like": 38982
+        "favorite": 4717,
+        "coin": 15228,
+        "share": 938,
+        "like": 39001
       }
     },
     {
@@ -4527,13 +4527,13 @@
       "duration": 1457,
       "pubdate": "2025-12-03T02:00:00Z",
       "stat": {
-        "view": 1662775,
-        "danmaku": 13884,
-        "reply": 3878,
-        "favorite": 4641,
-        "coin": 15065,
-        "share": 858,
-        "like": 37404
+        "view": 1664387,
+        "danmaku": 13888,
+        "reply": 3877,
+        "favorite": 4643,
+        "coin": 15069,
+        "share": 859,
+        "like": 37415
       }
     },
     {
@@ -4549,13 +4549,13 @@
       "duration": 1400,
       "pubdate": "2025-12-05T02:00:00Z",
       "stat": {
-        "view": 1917684,
-        "danmaku": 13692,
-        "reply": 5247,
-        "favorite": 5148,
-        "coin": 15420,
-        "share": 1287,
-        "like": 40929
+        "view": 1919474,
+        "danmaku": 13696,
+        "reply": 5248,
+        "favorite": 5152,
+        "coin": 15426,
+        "share": 1289,
+        "like": 40945
       }
     },
     {
@@ -4571,13 +4571,13 @@
       "duration": 1500,
       "pubdate": "2025-12-07T02:00:00Z",
       "stat": {
-        "view": 1713164,
-        "danmaku": 10796,
+        "view": 1714661,
+        "danmaku": 10800,
         "reply": 5640,
-        "favorite": 4719,
-        "coin": 15020,
+        "favorite": 4727,
+        "coin": 15027,
         "share": 1138,
-        "like": 39985
+        "like": 40002
       }
     },
     {
@@ -4593,13 +4593,13 @@
       "duration": 1353,
       "pubdate": "2025-12-09T02:00:00Z",
       "stat": {
-        "view": 1576174,
+        "view": 1577551,
         "danmaku": 12187,
         "reply": 4366,
-        "favorite": 4258,
-        "coin": 15016,
-        "share": 877,
-        "like": 37445
+        "favorite": 4257,
+        "coin": 15021,
+        "share": 878,
+        "like": 37462
       }
     },
     {
@@ -4615,13 +4615,13 @@
       "duration": 1414,
       "pubdate": "2025-12-11T02:00:00Z",
       "stat": {
-        "view": 1773350,
-        "danmaku": 13784,
+        "view": 1774880,
+        "danmaku": 13786,
         "reply": 4949,
-        "favorite": 5017,
-        "coin": 15832,
-        "share": 1312,
-        "like": 41763
+        "favorite": 5016,
+        "coin": 15837,
+        "share": 1313,
+        "like": 41781
       }
     },
     {
@@ -4637,13 +4637,13 @@
       "duration": 1322,
       "pubdate": "2025-12-13T02:00:00Z",
       "stat": {
-        "view": 1698289,
-        "danmaku": 15067,
+        "view": 1699864,
+        "danmaku": 15074,
         "reply": 4571,
-        "favorite": 4936,
-        "coin": 20187,
-        "share": 916,
-        "like": 42519
+        "favorite": 4943,
+        "coin": 20192,
+        "share": 917,
+        "like": 42532
       }
     },
     {
@@ -4659,13 +4659,13 @@
       "duration": 1396,
       "pubdate": "2025-12-15T02:00:00Z",
       "stat": {
-        "view": 1725091,
-        "danmaku": 12626,
+        "view": 1726665,
+        "danmaku": 12630,
         "reply": 4402,
-        "favorite": 4832,
-        "coin": 16712,
+        "favorite": 4838,
+        "coin": 16714,
         "share": 831,
-        "like": 40945
+        "like": 40964
       }
     },
     {
@@ -4681,13 +4681,13 @@
       "duration": 1395,
       "pubdate": "2025-12-17T02:00:00Z",
       "stat": {
-        "view": 1975461,
-        "danmaku": 13166,
-        "reply": 4004,
-        "favorite": 5113,
+        "view": 1976990,
+        "danmaku": 13169,
+        "reply": 4005,
+        "favorite": 5121,
         "coin": 16677,
         "share": 951,
-        "like": 45144
+        "like": 45165
       }
     },
     {
@@ -4703,13 +4703,13 @@
       "duration": 1300,
       "pubdate": "2025-12-19T02:00:00Z",
       "stat": {
-        "view": 1926224,
-        "danmaku": 15039,
-        "reply": 6172,
-        "favorite": 5329,
-        "coin": 19557,
-        "share": 1064,
-        "like": 43901
+        "view": 1927867,
+        "danmaku": 15044,
+        "reply": 6173,
+        "favorite": 5331,
+        "coin": 19559,
+        "share": 1065,
+        "like": 43919
       }
     },
     {
@@ -4725,13 +4725,13 @@
       "duration": 1330,
       "pubdate": "2025-12-21T02:00:00Z",
       "stat": {
-        "view": 1845394,
-        "danmaku": 11577,
+        "view": 1846849,
+        "danmaku": 11584,
         "reply": 4735,
-        "favorite": 4378,
-        "coin": 15496,
+        "favorite": 4381,
+        "coin": 15500,
         "share": 827,
-        "like": 39640
+        "like": 39653
       }
     },
     {
@@ -4747,13 +4747,13 @@
       "duration": 1379,
       "pubdate": "2025-12-23T02:00:00Z",
       "stat": {
-        "view": 1827794,
-        "danmaku": 11816,
-        "reply": 4436,
-        "favorite": 4709,
-        "coin": 15883,
+        "view": 1829329,
+        "danmaku": 11826,
+        "reply": 4438,
+        "favorite": 4713,
+        "coin": 15887,
         "share": 904,
-        "like": 40258
+        "like": 40278
       }
     },
     {
@@ -4769,13 +4769,13 @@
       "duration": 1329,
       "pubdate": "2025-12-25T02:00:00Z",
       "stat": {
-        "view": 2123117,
-        "danmaku": 19310,
+        "view": 2124946,
+        "danmaku": 19327,
         "reply": 4938,
-        "favorite": 6278,
-        "coin": 18283,
-        "share": 2637,
-        "like": 46260
+        "favorite": 6281,
+        "coin": 18287,
+        "share": 2639,
+        "like": 46280
       }
     },
     {
@@ -4791,13 +4791,13 @@
       "duration": 1416,
       "pubdate": "2025-12-27T02:00:00Z",
       "stat": {
-        "view": 1847682,
-        "danmaku": 13625,
-        "reply": 5606,
-        "favorite": 4816,
-        "coin": 16122,
+        "view": 1849327,
+        "danmaku": 13639,
+        "reply": 5609,
+        "favorite": 4821,
+        "coin": 16126,
         "share": 1214,
-        "like": 42081
+        "like": 42101
       }
     },
     {
@@ -4813,13 +4813,13 @@
       "duration": 1376,
       "pubdate": "2025-12-29T02:00:00Z",
       "stat": {
-        "view": 1873024,
-        "danmaku": 15472,
+        "view": 1874675,
+        "danmaku": 15484,
         "reply": 5772,
-        "favorite": 4678,
-        "coin": 15360,
+        "favorite": 4677,
+        "coin": 15362,
         "share": 1048,
-        "like": 41821
+        "like": 41832
       }
     },
     {
@@ -4835,13 +4835,13 @@
       "duration": 1367,
       "pubdate": "2025-12-31T02:00:00Z",
       "stat": {
-        "view": 1998922,
-        "danmaku": 13270,
+        "view": 2000488,
+        "danmaku": 13275,
         "reply": 6186,
-        "favorite": 5559,
-        "coin": 15058,
-        "share": 1548,
-        "like": 45346
+        "favorite": 5560,
+        "coin": 15062,
+        "share": 1549,
+        "like": 45361
       }
     },
     {
@@ -4857,13 +4857,13 @@
       "duration": 1370,
       "pubdate": "2026-01-02T02:00:00Z",
       "stat": {
-        "view": 1882837,
-        "danmaku": 23662,
+        "view": 1884493,
+        "danmaku": 23675,
         "reply": 7856,
-        "favorite": 6128,
+        "favorite": 6129,
         "coin": 22506,
         "share": 2391,
-        "like": 51464
+        "like": 51480
       }
     },
     {
@@ -4879,13 +4879,13 @@
       "duration": 1339,
       "pubdate": "2026-01-04T02:00:00Z",
       "stat": {
-        "view": 1941413,
-        "danmaku": 17564,
+        "view": 1943015,
+        "danmaku": 17567,
         "reply": 6068,
         "favorite": 5624,
-        "coin": 18857,
-        "share": 1785,
-        "like": 47888
+        "coin": 18858,
+        "share": 1786,
+        "like": 47905
       }
     },
     {
@@ -4901,13 +4901,13 @@
       "duration": 1401,
       "pubdate": "2026-01-06T02:00:00Z",
       "stat": {
-        "view": 1659819,
-        "danmaku": 14278,
+        "view": 1661205,
+        "danmaku": 14284,
         "reply": 4489,
-        "favorite": 4457,
-        "coin": 15581,
+        "favorite": 4459,
+        "coin": 15585,
         "share": 858,
-        "like": 40871
+        "like": 40886
       }
     },
     {
@@ -4923,13 +4923,13 @@
       "duration": 1379,
       "pubdate": "2026-01-08T02:00:00Z",
       "stat": {
-        "view": 2578976,
-        "danmaku": 26978,
-        "reply": 7084,
+        "view": 2580718,
+        "danmaku": 27007,
+        "reply": 7085,
         "favorite": 8804,
-        "coin": 20321,
-        "share": 3709,
-        "like": 59753
+        "coin": 20323,
+        "share": 3710,
+        "like": 59771
       }
     },
     {
@@ -4945,13 +4945,13 @@
       "duration": 1329,
       "pubdate": "2026-01-10T02:00:00Z",
       "stat": {
-        "view": 1563732,
-        "danmaku": 12953,
+        "view": 1565113,
+        "danmaku": 12956,
         "reply": 3786,
-        "favorite": 4239,
-        "coin": 16141,
-        "share": 816,
-        "like": 40316
+        "favorite": 4241,
+        "coin": 16145,
+        "share": 817,
+        "like": 40331
       }
     },
     {
@@ -4967,13 +4967,13 @@
       "duration": 1341,
       "pubdate": "2026-01-12T02:00:00Z",
       "stat": {
-        "view": 1557380,
-        "danmaku": 16633,
+        "view": 1558691,
+        "danmaku": 16640,
         "reply": 5209,
-        "favorite": 4289,
-        "coin": 14480,
+        "favorite": 4292,
+        "coin": 14482,
         "share": 904,
-        "like": 38793
+        "like": 38809
       }
     },
     {
@@ -4989,13 +4989,13 @@
       "duration": 1426,
       "pubdate": "2026-01-14T02:00:00Z",
       "stat": {
-        "view": 1610358,
-        "danmaku": 11749,
+        "view": 1611665,
+        "danmaku": 11751,
         "reply": 4213,
-        "favorite": 4259,
+        "favorite": 4262,
         "coin": 14800,
         "share": 784,
-        "like": 40348
+        "like": 40359
       }
     },
     {
@@ -5011,13 +5011,13 @@
       "duration": 1330,
       "pubdate": "2026-01-16T02:00:00Z",
       "stat": {
-        "view": 1729807,
-        "danmaku": 13803,
+        "view": 1731065,
+        "danmaku": 13807,
         "reply": 5228,
-        "favorite": 4774,
+        "favorite": 4776,
         "coin": 14530,
         "share": 1016,
-        "like": 40265
+        "like": 40277
       }
     },
     {
@@ -5033,13 +5033,13 @@
       "duration": 1348,
       "pubdate": "2026-01-18T02:00:00Z",
       "stat": {
-        "view": 1556518,
-        "danmaku": 16757,
-        "reply": 4600,
-        "favorite": 4315,
-        "coin": 14555,
-        "share": 913,
-        "like": 38587
+        "view": 1557789,
+        "danmaku": 16765,
+        "reply": 4602,
+        "favorite": 4313,
+        "coin": 14557,
+        "share": 914,
+        "like": 38603
       }
     },
     {
@@ -5055,13 +5055,13 @@
       "duration": 1303,
       "pubdate": "2026-01-20T02:00:00Z",
       "stat": {
-        "view": 1365942,
-        "danmaku": 10908,
-        "reply": 5557,
-        "favorite": 4116,
-        "coin": 14710,
-        "share": 860,
-        "like": 37891
+        "view": 1367115,
+        "danmaku": 10914,
+        "reply": 5558,
+        "favorite": 4113,
+        "coin": 14712,
+        "share": 861,
+        "like": 37909
       }
     },
     {
@@ -5077,13 +5077,13 @@
       "duration": 1330,
       "pubdate": "2026-01-22T02:00:00Z",
       "stat": {
-        "view": 1616926,
-        "danmaku": 17490,
+        "view": 1618177,
+        "danmaku": 17493,
         "reply": 6190,
-        "favorite": 5207,
-        "coin": 15996,
+        "favorite": 5205,
+        "coin": 16000,
         "share": 2237,
-        "like": 43743
+        "like": 43760
       }
     },
     {
@@ -5099,13 +5099,13 @@
       "duration": 1342,
       "pubdate": "2026-01-24T02:00:00Z",
       "stat": {
-        "view": 1496830,
-        "danmaku": 15214,
-        "reply": 4283,
-        "favorite": 4191,
-        "coin": 14043,
+        "view": 1498121,
+        "danmaku": 15216,
+        "reply": 4284,
+        "favorite": 4197,
+        "coin": 14051,
         "share": 780,
-        "like": 38563
+        "like": 38580
       }
     },
     {
@@ -5121,13 +5121,13 @@
       "duration": 1357,
       "pubdate": "2026-01-26T02:00:00Z",
       "stat": {
-        "view": 1589048,
-        "danmaku": 12850,
-        "reply": 3948,
-        "favorite": 4335,
-        "coin": 14325,
-        "share": 749,
-        "like": 38810
+        "view": 1590303,
+        "danmaku": 12851,
+        "reply": 3949,
+        "favorite": 4334,
+        "coin": 14333,
+        "share": 750,
+        "like": 38830
       }
     },
     {
@@ -5143,13 +5143,13 @@
       "duration": 1374,
       "pubdate": "2026-01-28T02:00:00Z",
       "stat": {
-        "view": 1692662,
-        "danmaku": 15613,
+        "view": 1694048,
+        "danmaku": 15615,
         "reply": 5576,
-        "favorite": 4586,
-        "coin": 14327,
+        "favorite": 4584,
+        "coin": 14330,
         "share": 949,
-        "like": 41304
+        "like": 41322
       }
     },
     {
@@ -5165,13 +5165,13 @@
       "duration": 1363,
       "pubdate": "2026-01-30T02:00:00Z",
       "stat": {
-        "view": 1826922,
-        "danmaku": 13578,
+        "view": 1828347,
+        "danmaku": 13579,
         "reply": 7361,
         "favorite": 5181,
-        "coin": 14678,
+        "coin": 14683,
         "share": 1090,
-        "like": 41981
+        "like": 42004
       }
     },
     {
@@ -5187,13 +5187,13 @@
       "duration": 1338,
       "pubdate": "2026-02-01T02:00:00Z",
       "stat": {
-        "view": 2313088,
-        "danmaku": 19075,
-        "reply": 8186,
-        "favorite": 8182,
-        "coin": 27582,
+        "view": 2314803,
+        "danmaku": 19087,
+        "reply": 8187,
+        "favorite": 8183,
+        "coin": 27590,
         "share": 4201,
-        "like": 62646
+        "like": 62674
       }
     },
     {
@@ -5209,13 +5209,13 @@
       "duration": 1315,
       "pubdate": "2026-02-03T02:00:00Z",
       "stat": {
-        "view": 1933658,
-        "danmaku": 16425,
+        "view": 1935127,
+        "danmaku": 16437,
         "reply": 5744,
-        "favorite": 5314,
-        "coin": 15938,
+        "favorite": 5317,
+        "coin": 15945,
         "share": 1427,
-        "like": 46516
+        "like": 46539
       }
     },
     {
@@ -5231,13 +5231,13 @@
       "duration": 1336,
       "pubdate": "2026-02-05T02:00:00Z",
       "stat": {
-        "view": 1526605,
-        "danmaku": 13753,
+        "view": 1527988,
+        "danmaku": 13754,
         "reply": 3793,
-        "favorite": 4181,
-        "coin": 14319,
+        "favorite": 4185,
+        "coin": 14321,
         "share": 807,
-        "like": 38767
+        "like": 38785
       }
     },
     {
@@ -5253,13 +5253,13 @@
       "duration": 1370,
       "pubdate": "2026-02-07T02:00:00Z",
       "stat": {
-        "view": 1424945,
-        "danmaku": 15131,
+        "view": 1426257,
+        "danmaku": 15138,
         "reply": 4218,
-        "favorite": 4045,
+        "favorite": 4041,
         "coin": 12985,
         "share": 784,
-        "like": 35740
+        "like": 35763
       }
     },
     {
@@ -5275,13 +5275,13 @@
       "duration": 1354,
       "pubdate": "2026-02-09T02:00:00Z",
       "stat": {
-        "view": 1417641,
-        "danmaku": 10591,
-        "reply": 4003,
-        "favorite": 3943,
-        "coin": 12977,
+        "view": 1418875,
+        "danmaku": 10592,
+        "reply": 4004,
+        "favorite": 3947,
+        "coin": 12979,
         "share": 605,
-        "like": 35642
+        "like": 35660
       }
     },
     {
@@ -5297,13 +5297,13 @@
       "duration": 1327,
       "pubdate": "2026-02-11T02:00:00Z",
       "stat": {
-        "view": 1533726,
-        "danmaku": 9335,
-        "reply": 3834,
-        "favorite": 4177,
-        "coin": 12955,
+        "view": 1534972,
+        "danmaku": 9337,
+        "reply": 3835,
+        "favorite": 4179,
+        "coin": 12958,
         "share": 738,
-        "like": 37184
+        "like": 37207
       }
     },
     {
@@ -5319,13 +5319,13 @@
       "duration": 1358,
       "pubdate": "2026-02-13T02:00:00Z",
       "stat": {
-        "view": 1485612,
-        "danmaku": 10931,
+        "view": 1486812,
+        "danmaku": 10932,
         "reply": 3967,
-        "favorite": 4265,
-        "coin": 12967,
-        "share": 743,
-        "like": 37504
+        "favorite": 4269,
+        "coin": 12969,
+        "share": 744,
+        "like": 37518
       }
     },
     {
@@ -5341,13 +5341,13 @@
       "duration": 1422,
       "pubdate": "2026-02-15T02:00:00Z",
       "stat": {
-        "view": 1383218,
-        "danmaku": 13458,
-        "reply": 3368,
-        "favorite": 4046,
-        "coin": 14144,
+        "view": 1384437,
+        "danmaku": 13466,
+        "reply": 3369,
+        "favorite": 4051,
+        "coin": 14146,
         "share": 742,
-        "like": 36692
+        "like": 36709
       }
     },
     {
@@ -5363,13 +5363,13 @@
       "duration": 1404,
       "pubdate": "2026-02-17T02:00:00Z",
       "stat": {
-        "view": 1484043,
-        "danmaku": 14268,
+        "view": 1485262,
+        "danmaku": 14275,
         "reply": 3790,
-        "favorite": 4975,
-        "coin": 18741,
+        "favorite": 4979,
+        "coin": 18745,
         "share": 850,
-        "like": 44692
+        "like": 44706
       }
     },
     {
@@ -5385,13 +5385,13 @@
       "duration": 1345,
       "pubdate": "2026-02-19T02:00:00Z",
       "stat": {
-        "view": 1906998,
-        "danmaku": 12923,
-        "reply": 5291,
-        "favorite": 5559,
-        "coin": 14907,
+        "view": 1908795,
+        "danmaku": 12926,
+        "reply": 5292,
+        "favorite": 5560,
+        "coin": 14911,
         "share": 1631,
-        "like": 42162
+        "like": 42182
       }
     },
     {
@@ -5407,13 +5407,13 @@
       "duration": 1359,
       "pubdate": "2026-02-21T02:00:00Z",
       "stat": {
-        "view": 1664498,
-        "danmaku": 9313,
+        "view": 1666796,
+        "danmaku": 9315,
         "reply": 4236,
-        "favorite": 4643,
-        "coin": 13442,
+        "favorite": 4645,
+        "coin": 13446,
         "share": 751,
-        "like": 40050
+        "like": 40075
       }
     },
     {
@@ -5429,13 +5429,13 @@
       "duration": 1360,
       "pubdate": "2026-02-23T02:00:00Z",
       "stat": {
-        "view": 1517426,
-        "danmaku": 10643,
+        "view": 1518682,
+        "danmaku": 10644,
         "reply": 4015,
-        "favorite": 4402,
-        "coin": 13413,
+        "favorite": 4395,
+        "coin": 13418,
         "share": 748,
-        "like": 38065
+        "like": 38076
       }
     },
     {
@@ -5451,13 +5451,13 @@
       "duration": 1345,
       "pubdate": "2026-02-25T02:00:00Z",
       "stat": {
-        "view": 1391672,
-        "danmaku": 9285,
+        "view": 1392892,
+        "danmaku": 9289,
         "reply": 3705,
-        "favorite": 3847,
-        "coin": 12827,
+        "favorite": 3851,
+        "coin": 12830,
         "share": 625,
-        "like": 36249
+        "like": 36266
       }
     },
     {
@@ -5473,13 +5473,13 @@
       "duration": 1346,
       "pubdate": "2026-02-27T02:00:00Z",
       "stat": {
-        "view": 1507663,
-        "danmaku": 14497,
+        "view": 1508987,
+        "danmaku": 14501,
         "reply": 5243,
-        "favorite": 4561,
-        "coin": 14788,
+        "favorite": 4564,
+        "coin": 14791,
         "share": 1176,
-        "like": 39773
+        "like": 39791
       }
     },
     {
@@ -5495,13 +5495,13 @@
       "duration": 1310,
       "pubdate": "2026-03-01T02:00:00Z",
       "stat": {
-        "view": 1508622,
-        "danmaku": 10778,
-        "reply": 4011,
-        "favorite": 4328,
-        "coin": 13260,
-        "share": 787,
-        "like": 39121
+        "view": 1509875,
+        "danmaku": 10782,
+        "reply": 4012,
+        "favorite": 4331,
+        "coin": 13265,
+        "share": 788,
+        "like": 39137
       }
     },
     {
@@ -5517,13 +5517,13 @@
       "duration": 1348,
       "pubdate": "2026-03-03T02:00:00Z",
       "stat": {
-        "view": 1382080,
-        "danmaku": 11093,
-        "reply": 6146,
-        "favorite": 4032,
-        "coin": 13063,
+        "view": 1383258,
+        "danmaku": 11098,
+        "reply": 6147,
+        "favorite": 4031,
+        "coin": 13065,
         "share": 814,
-        "like": 36928
+        "like": 36938
       }
     },
     {
@@ -5539,13 +5539,13 @@
       "duration": 1341,
       "pubdate": "2026-03-05T02:00:00Z",
       "stat": {
-        "view": 1422000,
-        "danmaku": 11582,
+        "view": 1423276,
+        "danmaku": 11590,
         "reply": 4242,
-        "favorite": 4192,
-        "coin": 13196,
+        "favorite": 4196,
+        "coin": 13201,
         "share": 804,
-        "like": 37118
+        "like": 37134
       }
     },
     {
@@ -5561,13 +5561,13 @@
       "duration": 1376,
       "pubdate": "2026-03-07T02:00:00Z",
       "stat": {
-        "view": 1528486,
-        "danmaku": 18668,
+        "view": 1529944,
+        "danmaku": 18677,
         "reply": 4390,
-        "favorite": 5034,
-        "coin": 17792,
+        "favorite": 5040,
+        "coin": 17799,
         "share": 1582,
-        "like": 43098
+        "like": 43122
       }
     },
     {
@@ -5583,13 +5583,13 @@
       "duration": 1336,
       "pubdate": "2026-03-09T02:00:00Z",
       "stat": {
-        "view": 1429437,
-        "danmaku": 11060,
+        "view": 1430742,
+        "danmaku": 11061,
         "reply": 3356,
-        "favorite": 3891,
-        "coin": 12840,
+        "favorite": 3895,
+        "coin": 12841,
         "share": 675,
-        "like": 35469
+        "like": 35488
       }
     },
     {
@@ -5605,13 +5605,13 @@
       "duration": 1352,
       "pubdate": "2026-03-11T02:00:00Z",
       "stat": {
-        "view": 1327091,
-        "danmaku": 10968,
+        "view": 1328356,
+        "danmaku": 10969,
         "reply": 3541,
         "favorite": 3795,
-        "coin": 13426,
+        "coin": 13427,
         "share": 654,
-        "like": 34279
+        "like": 34294
       }
     },
     {
@@ -5627,13 +5627,13 @@
       "duration": 1349,
       "pubdate": "2026-03-13T02:00:00Z",
       "stat": {
-        "view": 1493046,
-        "danmaku": 11255,
+        "view": 1494315,
+        "danmaku": 11257,
         "reply": 3849,
-        "favorite": 4156,
-        "coin": 13132,
+        "favorite": 4159,
+        "coin": 13136,
         "share": 711,
-        "like": 36503
+        "like": 36521
       }
     },
     {
@@ -5649,13 +5649,13 @@
       "duration": 1320,
       "pubdate": "2026-03-15T02:00:00Z",
       "stat": {
-        "view": 1528326,
-        "danmaku": 14592,
-        "reply": 6047,
-        "favorite": 4617,
-        "coin": 13799,
+        "view": 1529755,
+        "danmaku": 14596,
+        "reply": 6048,
+        "favorite": 4619,
+        "coin": 13801,
         "share": 995,
-        "like": 37392
+        "like": 37404
       }
     },
     {
@@ -5671,13 +5671,13 @@
       "duration": 1418,
       "pubdate": "2026-03-17T02:00:00Z",
       "stat": {
-        "view": 1597197,
-        "danmaku": 12941,
-        "reply": 4520,
-        "favorite": 4751,
-        "coin": 14671,
+        "view": 1598480,
+        "danmaku": 12943,
+        "reply": 4521,
+        "favorite": 4756,
+        "coin": 14672,
         "share": 962,
-        "like": 41447
+        "like": 41463
       }
     },
     {
@@ -5693,13 +5693,13 @@
       "duration": 1402,
       "pubdate": "2026-03-19T02:00:00Z",
       "stat": {
-        "view": 1386337,
-        "danmaku": 10516,
+        "view": 1387557,
+        "danmaku": 10517,
         "reply": 3761,
-        "favorite": 3862,
-        "coin": 12799,
+        "favorite": 3861,
+        "coin": 12802,
         "share": 645,
-        "like": 35049
+        "like": 35060
       }
     },
     {
@@ -5715,13 +5715,13 @@
       "duration": 1558,
       "pubdate": "2026-03-21T02:00:00Z",
       "stat": {
-        "view": 1460399,
-        "danmaku": 16243,
+        "view": 1461764,
+        "danmaku": 16244,
         "reply": 4780,
-        "favorite": 4457,
-        "coin": 13714,
+        "favorite": 4458,
+        "coin": 13718,
         "share": 953,
-        "like": 37916
+        "like": 37932
       }
     },
     {
@@ -5737,13 +5737,13 @@
       "duration": 1342,
       "pubdate": "2026-03-23T02:00:00Z",
       "stat": {
-        "view": 1515704,
-        "danmaku": 11503,
+        "view": 1517051,
+        "danmaku": 11508,
         "reply": 3730,
-        "favorite": 4569,
-        "coin": 14133,
+        "favorite": 4574,
+        "coin": 14134,
         "share": 808,
-        "like": 36681
+        "like": 36692
       }
     },
     {
@@ -5759,13 +5759,13 @@
       "duration": 1324,
       "pubdate": "2026-03-25T02:00:00Z",
       "stat": {
-        "view": 1343345,
-        "danmaku": 9602,
+        "view": 1344731,
+        "danmaku": 9605,
         "reply": 3299,
-        "favorite": 4077,
-        "coin": 13048,
+        "favorite": 4076,
+        "coin": 13051,
         "share": 600,
-        "like": 33439
+        "like": 33463
       }
     },
     {
@@ -5781,13 +5781,13 @@
       "duration": 1330,
       "pubdate": "2026-03-27T02:00:00Z",
       "stat": {
-        "view": 1307920,
-        "danmaku": 10369,
-        "reply": 3453,
+        "view": 1309205,
+        "danmaku": 10372,
+        "reply": 3454,
         "favorite": 3849,
-        "coin": 13669,
+        "coin": 13675,
         "share": 581,
-        "like": 33701
+        "like": 33716
       }
     },
     {
@@ -5803,13 +5803,13 @@
       "duration": 1353,
       "pubdate": "2026-03-29T02:00:00Z",
       "stat": {
-        "view": 1471884,
-        "danmaku": 11304,
-        "reply": 3405,
-        "favorite": 3942,
-        "coin": 12661,
+        "view": 1473089,
+        "danmaku": 11307,
+        "reply": 3407,
+        "favorite": 3945,
+        "coin": 12662,
         "share": 631,
-        "like": 36633
+        "like": 36646
       }
     },
     {
@@ -5825,13 +5825,13 @@
       "duration": 1352,
       "pubdate": "2026-03-31T02:00:00Z",
       "stat": {
-        "view": 1317416,
-        "danmaku": 12226,
+        "view": 1318587,
+        "danmaku": 12229,
         "reply": 3466,
         "favorite": 3632,
-        "coin": 11769,
+        "coin": 11770,
         "share": 623,
-        "like": 33476
+        "like": 33484
       }
     },
     {
@@ -5847,13 +5847,13 @@
       "duration": 1376,
       "pubdate": "2026-04-02T02:00:00Z",
       "stat": {
-        "view": 1456130,
-        "danmaku": 16331,
+        "view": 1457579,
+        "danmaku": 16342,
         "reply": 4169,
-        "favorite": 4695,
-        "coin": 13410,
+        "favorite": 4698,
+        "coin": 13415,
         "share": 1136,
-        "like": 35651
+        "like": 35670
       }
     },
     {
@@ -5869,13 +5869,13 @@
       "duration": 1355,
       "pubdate": "2026-04-04T02:00:00Z",
       "stat": {
-        "view": 1241990,
-        "danmaku": 9075,
+        "view": 1243173,
+        "danmaku": 9076,
         "reply": 2963,
         "favorite": 3533,
-        "coin": 12945,
-        "share": 462,
-        "like": 32404
+        "coin": 12947,
+        "share": 463,
+        "like": 32417
       }
     },
     {
@@ -5891,13 +5891,13 @@
       "duration": 1329,
       "pubdate": "2026-04-06T02:00:00Z",
       "stat": {
-        "view": 1405599,
-        "danmaku": 11978,
+        "view": 1406786,
+        "danmaku": 11984,
         "reply": 3400,
-        "favorite": 4012,
-        "coin": 12835,
+        "favorite": 4017,
+        "coin": 12838,
         "share": 637,
-        "like": 34867
+        "like": 34883
       }
     },
     {
@@ -5913,13 +5913,13 @@
       "duration": 1331,
       "pubdate": "2026-04-08T02:00:00Z",
       "stat": {
-        "view": 1198868,
+        "view": 1199998,
         "danmaku": 11938,
         "reply": 2491,
-        "favorite": 3549,
-        "coin": 12655,
+        "favorite": 3553,
+        "coin": 12657,
         "share": 519,
-        "like": 31972
+        "like": 31989
       }
     },
     {
@@ -5935,13 +5935,13 @@
       "duration": 1370,
       "pubdate": "2026-04-10T02:00:00Z",
       "stat": {
-        "view": 1304386,
-        "danmaku": 13345,
+        "view": 1305512,
+        "danmaku": 13352,
         "reply": 3508,
-        "favorite": 4078,
-        "coin": 12786,
-        "share": 659,
-        "like": 33599
+        "favorite": 4085,
+        "coin": 12792,
+        "share": 660,
+        "like": 33620
       }
     },
     {
@@ -5957,13 +5957,13 @@
       "duration": 1400,
       "pubdate": "2026-04-12T02:00:00Z",
       "stat": {
-        "view": 1488534,
-        "danmaku": 15353,
-        "reply": 4602,
-        "favorite": 5312,
-        "coin": 14143,
-        "share": 1507,
-        "like": 38273
+        "view": 1489983,
+        "danmaku": 15358,
+        "reply": 4603,
+        "favorite": 5320,
+        "coin": 14145,
+        "share": 1508,
+        "like": 38288
       }
     },
     {
@@ -5979,13 +5979,13 @@
       "duration": 1363,
       "pubdate": "2026-04-14T02:00:00Z",
       "stat": {
-        "view": 1217037,
-        "danmaku": 10634,
+        "view": 1218238,
+        "danmaku": 10639,
         "reply": 2678,
-        "favorite": 3534,
-        "coin": 12281,
+        "favorite": 3533,
+        "coin": 12283,
         "share": 579,
-        "like": 32486
+        "like": 32498
       }
     },
     {
@@ -6001,13 +6001,13 @@
       "duration": 1374,
       "pubdate": "2026-04-16T02:00:00Z",
       "stat": {
-        "view": 1283411,
-        "danmaku": 11099,
+        "view": 1284515,
+        "danmaku": 11102,
         "reply": 2380,
         "favorite": 3764,
-        "coin": 12772,
+        "coin": 12774,
         "share": 600,
-        "like": 34041
+        "like": 34054
       }
     },
     {
@@ -6023,13 +6023,13 @@
       "duration": 1375,
       "pubdate": "2026-04-18T02:00:00Z",
       "stat": {
-        "view": 1188544,
-        "danmaku": 12842,
+        "view": 1189575,
+        "danmaku": 12844,
         "reply": 2461,
-        "favorite": 3615,
-        "coin": 13433,
+        "favorite": 3616,
+        "coin": 13439,
         "share": 477,
-        "like": 33080
+        "like": 33093
       }
     },
     {
@@ -6045,13 +6045,13 @@
       "duration": 1333,
       "pubdate": "2026-04-20T02:00:00Z",
       "stat": {
-        "view": 1192804,
-        "danmaku": 9040,
+        "view": 1193863,
+        "danmaku": 9044,
         "reply": 2869,
-        "favorite": 3491,
-        "coin": 12405,
+        "favorite": 3493,
+        "coin": 12411,
         "share": 506,
-        "like": 32213
+        "like": 32224
       }
     },
     {
@@ -6067,13 +6067,13 @@
       "duration": 1349,
       "pubdate": "2026-04-22T02:00:00Z",
       "stat": {
-        "view": 1323781,
-        "danmaku": 12326,
+        "view": 1324998,
+        "danmaku": 12329,
         "reply": 3463,
-        "favorite": 4433,
-        "coin": 13055,
-        "share": 1442,
-        "like": 35345
+        "favorite": 4435,
+        "coin": 13061,
+        "share": 1443,
+        "like": 35362
       }
     },
     {
@@ -6089,13 +6089,13 @@
       "duration": 1456,
       "pubdate": "2026-04-24T02:00:00Z",
       "stat": {
-        "view": 1410035,
-        "danmaku": 12312,
-        "reply": 3356,
-        "favorite": 4556,
-        "coin": 13798,
+        "view": 1411188,
+        "danmaku": 12313,
+        "reply": 3357,
+        "favorite": 4557,
+        "coin": 13806,
         "share": 1086,
-        "like": 38554
+        "like": 38571
       }
     },
     {
@@ -6111,13 +6111,13 @@
       "duration": 1357,
       "pubdate": "2026-04-26T02:00:00Z",
       "stat": {
-        "view": 1255125,
+        "view": 1256152,
         "danmaku": 10555,
-        "reply": 3287,
-        "favorite": 3788,
-        "coin": 12960,
+        "reply": 3289,
+        "favorite": 3793,
+        "coin": 12964,
         "share": 609,
-        "like": 33793
+        "like": 33811
       }
     },
     {
@@ -6133,13 +6133,13 @@
       "duration": 1347,
       "pubdate": "2026-04-28T02:00:00Z",
       "stat": {
-        "view": 1240232,
-        "danmaku": 10047,
+        "view": 1241258,
+        "danmaku": 10049,
         "reply": 3137,
-        "favorite": 3630,
-        "coin": 12737,
+        "favorite": 3635,
+        "coin": 12745,
         "share": 570,
-        "like": 33341
+        "like": 33358
       }
     },
     {
@@ -6155,13 +6155,13 @@
       "duration": 1382,
       "pubdate": "2026-04-30T02:00:00Z",
       "stat": {
-        "view": 1144389,
-        "danmaku": 9458,
+        "view": 1145385,
+        "danmaku": 9459,
         "reply": 2591,
-        "favorite": 3519,
-        "coin": 12815,
+        "favorite": 3522,
+        "coin": 12821,
         "share": 493,
-        "like": 31943
+        "like": 31957
       }
     },
     {
@@ -6177,13 +6177,13 @@
       "duration": 1358,
       "pubdate": "2026-05-02T02:00:00Z",
       "stat": {
-        "view": 1101492,
-        "danmaku": 10501,
+        "view": 1102480,
+        "danmaku": 10502,
         "reply": 2944,
-        "favorite": 3374,
-        "coin": 12695,
+        "favorite": 3376,
+        "coin": 12699,
         "share": 446,
-        "like": 31035
+        "like": 31049
       }
     },
     {
@@ -6199,13 +6199,13 @@
       "duration": 1379,
       "pubdate": "2026-05-04T02:00:00Z",
       "stat": {
-        "view": 1204988,
+        "view": 1205959,
         "danmaku": 10155,
         "reply": 3302,
-        "favorite": 3811,
+        "favorite": 3814,
         "coin": 12794,
         "share": 726,
-        "like": 35316
+        "like": 35330
       }
     },
     {
@@ -6221,13 +6221,13 @@
       "duration": 1353,
       "pubdate": "2026-05-06T02:00:00Z",
       "stat": {
-        "view": 1251890,
-        "danmaku": 10339,
+        "view": 1252864,
+        "danmaku": 10342,
         "reply": 4032,
-        "favorite": 3836,
+        "favorite": 3835,
         "coin": 12748,
         "share": 585,
-        "like": 34555
+        "like": 34568
       }
     },
     {
@@ -6243,13 +6243,13 @@
       "duration": 1345,
       "pubdate": "2026-05-08T02:00:00Z",
       "stat": {
-        "view": 1079756,
-        "danmaku": 8714,
+        "view": 1080641,
+        "danmaku": 8715,
         "reply": 2962,
         "favorite": 3409,
-        "coin": 12267,
+        "coin": 12269,
         "share": 504,
-        "like": 31562
+        "like": 31574
       }
     },
     {
@@ -6265,13 +6265,13 @@
       "duration": 1371,
       "pubdate": "2026-05-10T02:00:00Z",
       "stat": {
-        "view": 1526343,
-        "danmaku": 23666,
-        "reply": 5533,
-        "favorite": 5921,
-        "coin": 18270,
-        "share": 2803,
-        "like": 45057
+        "view": 1527575,
+        "danmaku": 23672,
+        "reply": 5534,
+        "favorite": 5923,
+        "coin": 18273,
+        "share": 2804,
+        "like": 45074
       }
     },
     {
@@ -6287,13 +6287,13 @@
       "duration": 1318,
       "pubdate": "2026-05-12T02:00:00Z",
       "stat": {
-        "view": 1213975,
-        "danmaku": 14618,
+        "view": 1214932,
+        "danmaku": 14627,
         "reply": 4781,
         "favorite": 3786,
-        "coin": 12351,
+        "coin": 12353,
         "share": 871,
-        "like": 34007
+        "like": 34019
       }
     },
     {
@@ -6309,13 +6309,13 @@
       "duration": 1337,
       "pubdate": "2026-05-14T02:00:00Z",
       "stat": {
-        "view": 1332325,
-        "danmaku": 16169,
+        "view": 1333307,
+        "danmaku": 16176,
         "reply": 5013,
-        "favorite": 4423,
+        "favorite": 4422,
         "coin": 13110,
         "share": 1364,
-        "like": 38073
+        "like": 38082
       }
     },
     {
@@ -6331,13 +6331,13 @@
       "duration": 1332,
       "pubdate": "2026-05-16T02:00:00Z",
       "stat": {
-        "view": 1162251,
-        "danmaku": 12375,
+        "view": 1163126,
+        "danmaku": 12384,
         "reply": 3467,
-        "favorite": 3710,
-        "coin": 12768,
+        "favorite": 3714,
+        "coin": 12770,
         "share": 792,
-        "like": 34012
+        "like": 34025
       }
     },
     {
@@ -6353,13 +6353,13 @@
       "duration": 1335,
       "pubdate": "2026-05-18T02:00:00Z",
       "stat": {
-        "view": 1201698,
-        "danmaku": 14004,
-        "reply": 4108,
-        "favorite": 3870,
-        "coin": 12392,
+        "view": 1202579,
+        "danmaku": 14014,
+        "reply": 4109,
+        "favorite": 3871,
+        "coin": 12396,
         "share": 778,
-        "like": 34688
+        "like": 34704
       }
     },
     {
@@ -6375,13 +6375,13 @@
       "duration": 1343,
       "pubdate": "2026-05-20T02:00:00Z",
       "stat": {
-        "view": 1111513,
-        "danmaku": 14674,
+        "view": 1112376,
+        "danmaku": 14689,
         "reply": 6066,
         "favorite": 3793,
         "coin": 14298,
         "share": 971,
-        "like": 35340
+        "like": 35356
       }
     },
     {
@@ -6397,13 +6397,13 @@
       "duration": 1479,
       "pubdate": "2026-05-22T02:00:00Z",
       "stat": {
-        "view": 2699710,
-        "danmaku": 42615,
-        "reply": 26737,
-        "favorite": 28374,
-        "coin": 124906,
+        "view": 2701227,
+        "danmaku": 42629,
+        "reply": 26740,
+        "favorite": 28373,
+        "coin": 124938,
         "share": 13492,
-        "like": 138793
+        "like": 138827
       }
     },
     {
@@ -6419,13 +6419,13 @@
       "duration": 1326,
       "pubdate": "2026-05-24T02:00:00Z",
       "stat": {
-        "view": 2561666,
+        "view": 2562895,
         "danmaku": 16120,
         "reply": 7300,
-        "favorite": 15874,
-        "coin": 47620,
-        "share": 14136,
-        "like": 101241
+        "favorite": 15877,
+        "coin": 47628,
+        "share": 14138,
+        "like": 101263
       }
     },
     {
@@ -6441,13 +6441,13 @@
       "duration": 1359,
       "pubdate": "2026-05-26T02:00:00Z",
       "stat": {
-        "view": 1541127,
-        "danmaku": 11472,
+        "view": 1541980,
+        "danmaku": 11473,
         "reply": 5232,
-        "favorite": 5724,
-        "coin": 18166,
+        "favorite": 5722,
+        "coin": 18168,
         "share": 1263,
-        "like": 49899
+        "like": 49907
       }
     },
     {
@@ -6463,13 +6463,13 @@
       "duration": 1376,
       "pubdate": "2026-05-28T02:00:00Z",
       "stat": {
-        "view": 1373429,
-        "danmaku": 8204,
+        "view": 1374171,
+        "danmaku": 8207,
         "reply": 3517,
-        "favorite": 4404,
-        "coin": 12835,
-        "share": 761,
-        "like": 40774
+        "favorite": 4406,
+        "coin": 12837,
+        "share": 762,
+        "like": 40783
       }
     },
     {
@@ -6485,13 +6485,13 @@
       "duration": 1319,
       "pubdate": "2026-05-30T02:00:00Z",
       "stat": {
-        "view": 1301031,
-        "danmaku": 7951,
+        "view": 1301764,
+        "danmaku": 7953,
         "reply": 2766,
         "favorite": 4018,
         "coin": 12827,
         "share": 559,
-        "like": 37357
+        "like": 37368
       }
     },
     {
@@ -6507,13 +6507,13 @@
       "duration": 1399,
       "pubdate": "2026-06-01T02:00:00Z",
       "stat": {
-        "view": 1157182,
-        "danmaku": 9331,
+        "view": 1157865,
+        "danmaku": 9333,
         "reply": 2988,
         "favorite": 3498,
-        "coin": 10023,
-        "share": 529,
-        "like": 33047
+        "coin": 10027,
+        "share": 530,
+        "like": 33057
       }
     },
     {
@@ -6529,13 +6529,13 @@
       "duration": 1431,
       "pubdate": "2026-06-03T02:00:00Z",
       "stat": {
-        "view": 1143677,
-        "danmaku": 9240,
+        "view": 1144300,
+        "danmaku": 9242,
         "reply": 3050,
         "favorite": 3441,
-        "coin": 9584,
+        "coin": 9587,
         "share": 600,
-        "like": 32129
+        "like": 32137
       }
     },
     {
@@ -6551,13 +6551,13 @@
       "duration": 1413,
       "pubdate": "2026-06-07T02:00:00Z",
       "stat": {
-        "view": 1376378,
+        "view": 1377029,
         "danmaku": 9811,
         "reply": 3302,
-        "favorite": 4020,
-        "coin": 11489,
+        "favorite": 4021,
+        "coin": 11491,
         "share": 669,
-        "like": 38566
+        "like": 38572
       }
     },
     {
@@ -6573,13 +6573,13 @@
       "duration": 1431,
       "pubdate": "2026-10-21T02:00:00Z",
       "stat": {
-        "view": 949957,
-        "danmaku": 8428,
-        "reply": 3082,
-        "favorite": 4616,
-        "coin": 9744,
+        "view": 951641,
+        "danmaku": 8432,
+        "reply": 3084,
+        "favorite": 4622,
+        "coin": 9746,
         "share": 1293,
-        "like": 33618
+        "like": 33636
       }
     }
   ]
